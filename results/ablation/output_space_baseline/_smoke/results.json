@@ -1,0 +1,28 @@
+{
+  "args": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "dataset": "gsm8k",
+    "temperature": 0.7,
+    "top_p": 1.0,
+    "seed": 42,
+    "n_samples": 8,
+    "k_values": "1,4,8",
+    "num_engines": 2,
+    "gpu_memory": 0.4,
+    "output_dir": "results/reviewexp/e6_self_consistency/_smoke"
+  },
+  "base_greedy": 0.20833333333333334,
+  "self_consistency": {
+    "1": {
+      "accuracy": 0.20833333333333334
+    },
+    "4": {
+      "accuracy": 0.2916666666666667
+    },
+    "8": {
+      "accuracy": 0.3333333333333333
+    }
+  },
+  "sampling_seconds": 11.64429783821106,
+  "end_time": "2026-07-20T16:32:59.844722"
+}

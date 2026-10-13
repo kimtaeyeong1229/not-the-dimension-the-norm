@@ -1,0 +1,20 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dataset": "gsm8k",
+  "train_samples": 200,
+  "test_samples": null,
+  "tl_config": "tiny",
+  "rank": 2,
+  "population_size": 1000,
+  "tl_sigma_values": "0.01,0.05,0.1,0.5,1.0",
+  "top_k_ratios": "0.01,0.04,0.05,0.1",
+  "treatments": "all",
+  "seeds": "42,1,2",
+  "num_engines": 1,
+  "tp": 1,
+  "precision": "bfloat16",
+  "gpu_memory": 0.85,
+  "cuda_devices": null,
+  "max_tokens": 1024,
+  "output_dir": "results/optimal_parameterization_of_lora_xs"
+}

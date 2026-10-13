@@ -1,0 +1,64 @@
+{
+  "args": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "dataset": "gsm8k",
+    "rank": 2,
+    "u": 1,
+    "ntie": 10,
+    "target_modules": "v_proj,o_proj,up_proj,down_proj",
+    "lr": 0.0002,
+    "seed": 42,
+    "num_epochs": 2,
+    "batch_size": 8,
+    "group_size": 8,
+    "clip_eps": 0.2,
+    "inner_epochs": 1,
+    "kl_beta": 0.001,
+    "sample_temperature": 1.0,
+    "sample_top_p": 0.95,
+    "grad_clip": 1.0,
+    "train_samples": 16,
+    "test_samples": 4,
+    "max_new_tokens": 96,
+    "max_prompt_len": 512,
+    "eval_batch_size": 16,
+    "output_dir": "results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/kl_smoke",
+    "dtype": "float32",
+    "skip_base_eval": true,
+    "skip_final_eval": true,
+    "smoke": false
+  },
+  "v_dim": 12,
+  "base_accuracy": null,
+  "final_accuracy": null,
+  "improvement": null,
+  "train_time_sec": 74.77585101127625,
+  "history": [
+    {
+      "epoch": 1,
+      "mean_reward": 0.0078125,
+      "mean_loss": 6.983721201764332e-09,
+      "mean_ratio": 1.0000001047737896
+    },
+    {
+      "epoch": 2,
+      "mean_reward": 0.015625,
+      "mean_loss": 1.0310701331340118e-08,
+      "mean_ratio": 1.00000009406358
+    }
+  ],
+  "v_final": [
+    0.0003903407487086952,
+    -0.00041300730663351715,
+    0.0003592699649743736,
+    0.00029388468828983605,
+    -0.00015923278988339007,
+    -0.0001745302724884823,
+    0.00040072560659609735,
+    0.0004057980258949101,
+    0.00032051739981397986,
+    -0.00019520113710314035,
+    -0.00041430460987612605,
+    0.0003915545530617237
+  ]
+}

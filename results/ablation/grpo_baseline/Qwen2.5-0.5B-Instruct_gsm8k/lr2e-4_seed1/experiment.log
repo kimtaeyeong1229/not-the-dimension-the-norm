@@ -1,0 +1,81 @@
+18:00:24 | Args: {
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dataset": "gsm8k",
+  "rank": 2,
+  "u": 1,
+  "ntie": 10,
+  "target_modules": "v_proj,o_proj,up_proj,down_proj",
+  "lr": 0.0002,
+  "seed": 1,
+  "num_epochs": 3,
+  "batch_size": 64,
+  "group_size": 4,
+  "clip_eps": 0.2,
+  "inner_epochs": 1,
+  "sample_temperature": 1.0,
+  "sample_top_p": 0.95,
+  "grad_clip": 1.0,
+  "train_samples": 200,
+  "test_samples": null,
+  "max_new_tokens": 512,
+  "max_prompt_len": 512,
+  "eval_batch_size": 16,
+  "output_dir": "results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr2e-4_seed1",
+  "dtype": "float32",
+  "skip_base_eval": false,
+  "skip_final_eval": false,
+  "smoke": false
+}
+18:00:24 | Loading model Qwen/Qwen2.5-0.5B-Instruct...
+18:00:31 | TinyLoRA wrapped: v_dim=12, v_groups=12, modules=96, target_modules=['v_proj', 'o_proj', 'up_proj', 'down_proj']
+18:00:31 | Train: 200, Test: 1319
+18:00:31 | --- Base eval (v=0) ---
+18:01:10 |   eval 64/1319: running acc=0.3594
+18:01:51 |   eval 128/1319: running acc=0.3828
+18:02:32 |   eval 192/1319: running acc=0.4115
+18:03:10 |   eval 256/1319: running acc=0.4219
+18:03:49 |   eval 320/1319: running acc=0.4344
+18:04:28 |   eval 384/1319: running acc=0.4271
+18:05:08 |   eval 448/1319: running acc=0.4308
+18:05:47 |   eval 512/1319: running acc=0.4414
+18:06:25 |   eval 576/1319: running acc=0.4375
+18:07:01 |   eval 640/1319: running acc=0.4344
+18:07:38 |   eval 704/1319: running acc=0.4332
+18:08:17 |   eval 768/1319: running acc=0.4349
+18:08:56 |   eval 832/1319: running acc=0.4327
+18:09:31 |   eval 896/1319: running acc=0.4408
+18:10:07 |   eval 960/1319: running acc=0.4385
+18:10:48 |   eval 1024/1319: running acc=0.4326
+18:11:28 |   eval 1088/1319: running acc=0.4292
+18:12:08 |   eval 1152/1319: running acc=0.4236
+18:12:50 |   eval 1216/1319: running acc=0.4235
+18:13:27 |   eval 1280/1319: running acc=0.4211
+18:13:51 |   eval 1319/1319: running acc=0.4215
+18:13:51 | Base accuracy: 0.4215 (799.6s)
+18:13:51 | --- GRPO Training (lr=0.0002, seed=1) ---
+19:25:36 | Training took 4304.8s
+19:25:36 | --- Final eval ---
+19:26:14 |   eval 64/1319: running acc=0.3594
+19:26:55 |   eval 128/1319: running acc=0.3906
+19:27:36 |   eval 192/1319: running acc=0.4167
+19:28:12 |   eval 256/1319: running acc=0.4258
+19:28:50 |   eval 320/1319: running acc=0.4406
+19:29:30 |   eval 384/1319: running acc=0.4349
+19:30:09 |   eval 448/1319: running acc=0.4375
+19:30:48 |   eval 512/1319: running acc=0.4473
+19:31:25 |   eval 576/1319: running acc=0.4427
+19:32:01 |   eval 640/1319: running acc=0.4375
+19:32:38 |   eval 704/1319: running acc=0.4347
+19:33:17 |   eval 768/1319: running acc=0.4375
+19:33:56 |   eval 832/1319: running acc=0.4351
+19:34:33 |   eval 896/1319: running acc=0.4431
+19:35:09 |   eval 960/1319: running acc=0.4406
+19:35:50 |   eval 1024/1319: running acc=0.4346
+19:36:29 |   eval 1088/1319: running acc=0.4311
+19:37:10 |   eval 1152/1319: running acc=0.4271
+19:37:51 |   eval 1216/1319: running acc=0.4268
+19:38:28 |   eval 1280/1319: running acc=0.4250
+19:38:52 |   eval 1319/1319: running acc=0.4253
+19:38:52 | Final accuracy: 0.4253 (796.1s)
+19:38:52 | Improvement: 0.4215 -> 0.4253 (Δ=+0.0038)
+19:38:52 | Results saved to results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr2e-4_seed1/results.json

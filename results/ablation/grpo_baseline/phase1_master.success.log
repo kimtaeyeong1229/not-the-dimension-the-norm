@@ -1,0 +1,502 @@
+== TinyLoRA+GRPO sweep ==
+model=Qwen/Qwen2.5-0.5B-Instruct dataset=gsm8k
+lrs=[1e-7 1e-6 1e-5 1e-4 2e-4] seeds=[42]
+epochs=3 batch=64 group=4 train=200
+
+[run]  lr=1e-7 seed=42 -> results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr1e-7_seed42
+02:18:40 | Args: {
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dataset": "gsm8k",
+  "rank": 2,
+  "u": 1,
+  "ntie": 10,
+  "target_modules": "v_proj,o_proj,up_proj,down_proj",
+  "lr": 1e-07,
+  "seed": 42,
+  "num_epochs": 3,
+  "batch_size": 64,
+  "group_size": 4,
+  "clip_eps": 0.2,
+  "inner_epochs": 1,
+  "sample_temperature": 1.0,
+  "sample_top_p": 0.95,
+  "grad_clip": 1.0,
+  "train_samples": 200,
+  "test_samples": null,
+  "max_new_tokens": 512,
+  "max_prompt_len": 512,
+  "eval_batch_size": 16,
+  "output_dir": "results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr1e-7_seed42",
+  "dtype": "float32",
+  "skip_base_eval": false,
+  "skip_final_eval": false,
+  "smoke": false
+}
+02:18:40 | Loading model Qwen/Qwen2.5-0.5B-Instruct...
+`torch_dtype` is deprecated! Use `dtype` instead!
+02:18:47 | TinyLoRA wrapped: v_dim=12, v_groups=12, modules=96, target_modules=['v_proj', 'o_proj', 'up_proj', 'down_proj']
+02:18:47 | Train: 200, Test: 1319
+02:18:47 | --- Base eval (v=0) ---
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+02:19:25 |   eval 64/1319: running acc=0.3594
+02:20:06 |   eval 128/1319: running acc=0.3828
+02:20:47 |   eval 192/1319: running acc=0.4115
+02:21:25 |   eval 256/1319: running acc=0.4219
+02:22:04 |   eval 320/1319: running acc=0.4344
+02:22:44 |   eval 384/1319: running acc=0.4271
+02:23:23 |   eval 448/1319: running acc=0.4308
+02:24:03 |   eval 512/1319: running acc=0.4414
+02:24:40 |   eval 576/1319: running acc=0.4375
+02:25:16 |   eval 640/1319: running acc=0.4344
+02:25:53 |   eval 704/1319: running acc=0.4332
+02:26:31 |   eval 768/1319: running acc=0.4349
+02:27:11 |   eval 832/1319: running acc=0.4327
+02:27:46 |   eval 896/1319: running acc=0.4408
+02:28:22 |   eval 960/1319: running acc=0.4385
+02:29:03 |   eval 1024/1319: running acc=0.4326
+02:29:43 |   eval 1088/1319: running acc=0.4292
+02:30:23 |   eval 1152/1319: running acc=0.4236
+02:31:04 |   eval 1216/1319: running acc=0.4235
+02:31:42 |   eval 1280/1319: running acc=0.4211
+02:32:06 |   eval 1319/1319: running acc=0.4215
+02:32:06 | Base accuracy: 0.4215 (799.3s)
+02:32:06 | --- GRPO Training (lr=1e-07, seed=42) ---
+  ep 1/3 batch 1/4: reward=0.3516 loss=0.0000 ratio=1.0000 kl=-0.0000
+  ep 1/3 batch 2/4: reward=0.3711 loss=-0.0000 ratio=1.0000 kl=0.0000
+  ep 1/3 batch 3/4: reward=0.3125 loss=-0.0000 ratio=1.0000 kl=0.0000
+  ep 1/3 batch 4/4: reward=0.3438 loss=-0.0000 ratio=1.0000 kl=-0.0000
+Epoch 1 done: mean_reward=0.3450
+  ep 2/3 batch 1/4: reward=0.3711 loss=-0.0000 ratio=1.0000 kl=0.0000
+  ep 2/3 batch 2/4: reward=0.3438 loss=0.0000 ratio=1.0000 kl=0.0000
+  ep 2/3 batch 3/4: reward=0.3008 loss=-0.0000 ratio=1.0000 kl=0.0000
+  ep 2/3 batch 4/4: reward=0.2812 loss=-0.0000 ratio=1.0000 kl=0.0000
+Epoch 2 done: mean_reward=0.3362
+  ep 3/3 batch 1/4: reward=0.3750 loss=0.0000 ratio=1.0000 kl=-0.0000
+  ep 3/3 batch 2/4: reward=0.2891 loss=0.0000 ratio=1.0000 kl=-0.0000
+  ep 3/3 batch 3/4: reward=0.3516 loss=-0.0000 ratio=1.0000 kl=0.0000
+  ep 3/3 batch 4/4: reward=0.2812 loss=-0.0000 ratio=1.0000 kl=0.0000
+Epoch 3 done: mean_reward=0.3362
+03:45:05 | Training took 4378.7s
+03:45:05 | --- Final eval ---
+03:45:43 |   eval 64/1319: running acc=0.3594
+03:46:24 |   eval 128/1319: running acc=0.3828
+03:47:05 |   eval 192/1319: running acc=0.4115
+03:47:43 |   eval 256/1319: running acc=0.4219
+03:48:22 |   eval 320/1319: running acc=0.4344
+03:49:02 |   eval 384/1319: running acc=0.4271
+03:49:41 |   eval 448/1319: running acc=0.4308
+03:50:21 |   eval 512/1319: running acc=0.4414
+03:50:58 |   eval 576/1319: running acc=0.4375
+03:51:34 |   eval 640/1319: running acc=0.4344
+03:52:11 |   eval 704/1319: running acc=0.4332
+03:52:50 |   eval 768/1319: running acc=0.4349
+03:53:29 |   eval 832/1319: running acc=0.4327
+03:54:04 |   eval 896/1319: running acc=0.4408
+03:54:40 |   eval 960/1319: running acc=0.4385
+03:55:21 |   eval 1024/1319: running acc=0.4326
+03:56:01 |   eval 1088/1319: running acc=0.4292
+03:56:42 |   eval 1152/1319: running acc=0.4236
+03:57:23 |   eval 1216/1319: running acc=0.4235
+03:58:00 |   eval 1280/1319: running acc=0.4211
+03:58:24 |   eval 1319/1319: running acc=0.4215
+03:58:24 | Final accuracy: 0.4215 (799.6s)
+03:58:24 | Improvement: 0.4215 -> 0.4215 (Δ=+0.0000)
+03:58:24 | Results saved to results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr1e-7_seed42/results.json
+[run]  lr=1e-6 seed=42 -> results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr1e-6_seed42
+03:58:26 | Args: {
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dataset": "gsm8k",
+  "rank": 2,
+  "u": 1,
+  "ntie": 10,
+  "target_modules": "v_proj,o_proj,up_proj,down_proj",
+  "lr": 1e-06,
+  "seed": 42,
+  "num_epochs": 3,
+  "batch_size": 64,
+  "group_size": 4,
+  "clip_eps": 0.2,
+  "inner_epochs": 1,
+  "sample_temperature": 1.0,
+  "sample_top_p": 0.95,
+  "grad_clip": 1.0,
+  "train_samples": 200,
+  "test_samples": null,
+  "max_new_tokens": 512,
+  "max_prompt_len": 512,
+  "eval_batch_size": 16,
+  "output_dir": "results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr1e-6_seed42",
+  "dtype": "float32",
+  "skip_base_eval": false,
+  "skip_final_eval": false,
+  "smoke": false
+}
+03:58:26 | Loading model Qwen/Qwen2.5-0.5B-Instruct...
+`torch_dtype` is deprecated! Use `dtype` instead!
+03:58:33 | TinyLoRA wrapped: v_dim=12, v_groups=12, modules=96, target_modules=['v_proj', 'o_proj', 'up_proj', 'down_proj']
+03:58:33 | Train: 200, Test: 1319
+03:58:33 | --- Base eval (v=0) ---
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+03:59:11 |   eval 64/1319: running acc=0.3594
+03:59:52 |   eval 128/1319: running acc=0.3828
+04:00:33 |   eval 192/1319: running acc=0.4115
+04:01:12 |   eval 256/1319: running acc=0.4219
+04:01:51 |   eval 320/1319: running acc=0.4344
+04:02:31 |   eval 384/1319: running acc=0.4271
+04:03:11 |   eval 448/1319: running acc=0.4308
+04:03:50 |   eval 512/1319: running acc=0.4414
+04:04:27 |   eval 576/1319: running acc=0.4375
+04:05:04 |   eval 640/1319: running acc=0.4344
+04:05:41 |   eval 704/1319: running acc=0.4332
+04:06:20 |   eval 768/1319: running acc=0.4349
+04:06:59 |   eval 832/1319: running acc=0.4327
+04:07:35 |   eval 896/1319: running acc=0.4408
+04:08:11 |   eval 960/1319: running acc=0.4385
+04:08:52 |   eval 1024/1319: running acc=0.4326
+04:09:32 |   eval 1088/1319: running acc=0.4292
+04:10:12 |   eval 1152/1319: running acc=0.4236
+04:10:54 |   eval 1216/1319: running acc=0.4235
+04:11:31 |   eval 1280/1319: running acc=0.4211
+04:11:56 |   eval 1319/1319: running acc=0.4215
+04:11:56 | Base accuracy: 0.4215 (802.9s)
+04:11:56 | --- GRPO Training (lr=1e-06, seed=42) ---
+  ep 1/3 batch 1/4: reward=0.3516 loss=0.0000 ratio=1.0000 kl=-0.0000
+  ep 1/3 batch 2/4: reward=0.3711 loss=-0.0000 ratio=1.0000 kl=0.0000
+  ep 1/3 batch 3/4: reward=0.3125 loss=-0.0000 ratio=1.0000 kl=-0.0000
+  ep 1/3 batch 4/4: reward=0.3438 loss=-0.0000 ratio=1.0000 kl=-0.0000
+Epoch 1 done: mean_reward=0.3450
+  ep 2/3 batch 1/4: reward=0.3711 loss=0.0000 ratio=1.0000 kl=0.0000
+  ep 2/3 batch 2/4: reward=0.3438 loss=-0.0000 ratio=1.0000 kl=0.0000
+  ep 2/3 batch 3/4: reward=0.3008 loss=-0.0000 ratio=1.0000 kl=-0.0000
+  ep 2/3 batch 4/4: reward=0.2812 loss=-0.0000 ratio=1.0000 kl=-0.0000
+Epoch 2 done: mean_reward=0.3362
+  ep 3/3 batch 1/4: reward=0.3750 loss=-0.0000 ratio=1.0000 kl=-0.0000
+  ep 3/3 batch 2/4: reward=0.2891 loss=0.0000 ratio=1.0000 kl=0.0000
+  ep 3/3 batch 3/4: reward=0.3516 loss=-0.0000 ratio=1.0000 kl=0.0000
+  ep 3/3 batch 4/4: reward=0.2812 loss=-0.0000 ratio=1.0000 kl=0.0000
+Epoch 3 done: mean_reward=0.3362
+05:24:59 | Training took 4383.2s
+05:24:59 | --- Final eval ---
+05:25:37 |   eval 64/1319: running acc=0.3594
+05:26:18 |   eval 128/1319: running acc=0.3828
+05:27:00 |   eval 192/1319: running acc=0.4115
+05:27:38 |   eval 256/1319: running acc=0.4219
+05:28:17 |   eval 320/1319: running acc=0.4344
+05:28:57 |   eval 384/1319: running acc=0.4271
+05:29:37 |   eval 448/1319: running acc=0.4308
+05:30:16 |   eval 512/1319: running acc=0.4414
+05:30:54 |   eval 576/1319: running acc=0.4375
+05:31:30 |   eval 640/1319: running acc=0.4344
+05:32:07 |   eval 704/1319: running acc=0.4332
+05:32:46 |   eval 768/1319: running acc=0.4349
+05:33:26 |   eval 832/1319: running acc=0.4327
+05:34:01 |   eval 896/1319: running acc=0.4408
+05:34:37 |   eval 960/1319: running acc=0.4385
+05:35:19 |   eval 1024/1319: running acc=0.4326
+05:35:58 |   eval 1088/1319: running acc=0.4292
+05:36:39 |   eval 1152/1319: running acc=0.4236
+05:37:21 |   eval 1216/1319: running acc=0.4235
+05:37:58 |   eval 1280/1319: running acc=0.4211
+05:38:22 |   eval 1319/1319: running acc=0.4215
+05:38:22 | Final accuracy: 0.4215 (803.5s)
+05:38:22 | Improvement: 0.4215 -> 0.4215 (Δ=+0.0000)
+05:38:22 | Results saved to results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr1e-6_seed42/results.json
+[run]  lr=1e-5 seed=42 -> results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr1e-5_seed42
+05:38:24 | Args: {
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dataset": "gsm8k",
+  "rank": 2,
+  "u": 1,
+  "ntie": 10,
+  "target_modules": "v_proj,o_proj,up_proj,down_proj",
+  "lr": 1e-05,
+  "seed": 42,
+  "num_epochs": 3,
+  "batch_size": 64,
+  "group_size": 4,
+  "clip_eps": 0.2,
+  "inner_epochs": 1,
+  "sample_temperature": 1.0,
+  "sample_top_p": 0.95,
+  "grad_clip": 1.0,
+  "train_samples": 200,
+  "test_samples": null,
+  "max_new_tokens": 512,
+  "max_prompt_len": 512,
+  "eval_batch_size": 16,
+  "output_dir": "results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr1e-5_seed42",
+  "dtype": "float32",
+  "skip_base_eval": false,
+  "skip_final_eval": false,
+  "smoke": false
+}
+05:38:24 | Loading model Qwen/Qwen2.5-0.5B-Instruct...
+`torch_dtype` is deprecated! Use `dtype` instead!
+05:38:31 | TinyLoRA wrapped: v_dim=12, v_groups=12, modules=96, target_modules=['v_proj', 'o_proj', 'up_proj', 'down_proj']
+05:38:31 | Train: 200, Test: 1319
+05:38:31 | --- Base eval (v=0) ---
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+05:39:09 |   eval 64/1319: running acc=0.3594
+05:39:50 |   eval 128/1319: running acc=0.3828
+05:40:31 |   eval 192/1319: running acc=0.4115
+05:41:09 |   eval 256/1319: running acc=0.4219
+05:41:48 |   eval 320/1319: running acc=0.4344
+05:42:28 |   eval 384/1319: running acc=0.4271
+05:43:07 |   eval 448/1319: running acc=0.4308
+05:43:46 |   eval 512/1319: running acc=0.4414
+05:44:23 |   eval 576/1319: running acc=0.4375
+05:45:00 |   eval 640/1319: running acc=0.4344
+05:45:36 |   eval 704/1319: running acc=0.4332
+05:46:15 |   eval 768/1319: running acc=0.4349
+05:46:54 |   eval 832/1319: running acc=0.4327
+05:47:30 |   eval 896/1319: running acc=0.4408
+05:48:06 |   eval 960/1319: running acc=0.4385
+05:48:46 |   eval 1024/1319: running acc=0.4326
+05:49:26 |   eval 1088/1319: running acc=0.4292
+05:50:07 |   eval 1152/1319: running acc=0.4236
+05:50:48 |   eval 1216/1319: running acc=0.4235
+05:51:25 |   eval 1280/1319: running acc=0.4211
+05:51:49 |   eval 1319/1319: running acc=0.4215
+05:51:49 | Base accuracy: 0.4215 (798.2s)
+05:51:49 | --- GRPO Training (lr=1e-05, seed=42) ---
+  ep 1/3 batch 1/4: reward=0.3516 loss=0.0000 ratio=1.0000 kl=-0.0000
+  ep 1/3 batch 2/4: reward=0.3711 loss=0.0000 ratio=1.0000 kl=0.0000
+  ep 1/3 batch 3/4: reward=0.3125 loss=-0.0000 ratio=1.0000 kl=-0.0000
+  ep 1/3 batch 4/4: reward=0.3438 loss=0.0000 ratio=1.0000 kl=-0.0000
+Epoch 1 done: mean_reward=0.3450
+  ep 2/3 batch 1/4: reward=0.3711 loss=-0.0000 ratio=1.0000 kl=-0.0000
+  ep 2/3 batch 2/4: reward=0.3438 loss=0.0000 ratio=1.0000 kl=-0.0000
+  ep 2/3 batch 3/4: reward=0.2969 loss=-0.0000 ratio=1.0000 kl=0.0000
+  ep 2/3 batch 4/4: reward=0.1562 loss=-0.0000 ratio=1.0000 kl=-0.0000
+Epoch 2 done: mean_reward=0.3300
+  ep 3/3 batch 1/4: reward=0.3828 loss=-0.0000 ratio=1.0000 kl=0.0000
+  ep 3/3 batch 2/4: reward=0.2852 loss=-0.0000 ratio=1.0000 kl=-0.0000
+  ep 3/3 batch 3/4: reward=0.3281 loss=-0.0000 ratio=1.0000 kl=-0.0000
+  ep 3/3 batch 4/4: reward=0.4688 loss=0.0000 ratio=1.0000 kl=0.0000
+Epoch 3 done: mean_reward=0.3375
+07:04:23 | Training took 4354.0s
+07:04:23 | --- Final eval ---
+07:05:01 |   eval 64/1319: running acc=0.3594
+07:05:42 |   eval 128/1319: running acc=0.3828
+07:06:23 |   eval 192/1319: running acc=0.4115
+07:07:01 |   eval 256/1319: running acc=0.4219
+07:07:40 |   eval 320/1319: running acc=0.4344
+07:08:20 |   eval 384/1319: running acc=0.4271
+07:09:00 |   eval 448/1319: running acc=0.4308
+07:09:39 |   eval 512/1319: running acc=0.4414
+07:10:16 |   eval 576/1319: running acc=0.4375
+07:10:52 |   eval 640/1319: running acc=0.4344
+07:11:29 |   eval 704/1319: running acc=0.4332
+07:12:08 |   eval 768/1319: running acc=0.4349
+07:12:47 |   eval 832/1319: running acc=0.4327
+07:13:22 |   eval 896/1319: running acc=0.4408
+07:13:58 |   eval 960/1319: running acc=0.4385
+07:14:39 |   eval 1024/1319: running acc=0.4326
+07:15:19 |   eval 1088/1319: running acc=0.4292
+07:15:59 |   eval 1152/1319: running acc=0.4236
+07:16:40 |   eval 1216/1319: running acc=0.4235
+07:17:17 |   eval 1280/1319: running acc=0.4211
+07:17:41 |   eval 1319/1319: running acc=0.4215
+07:17:41 | Final accuracy: 0.4215 (798.0s)
+07:17:41 | Improvement: 0.4215 -> 0.4215 (Δ=+0.0000)
+07:17:41 | Results saved to results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr1e-5_seed42/results.json
+[run]  lr=1e-4 seed=42 -> results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr1e-4_seed42
+07:17:43 | Args: {
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dataset": "gsm8k",
+  "rank": 2,
+  "u": 1,
+  "ntie": 10,
+  "target_modules": "v_proj,o_proj,up_proj,down_proj",
+  "lr": 0.0001,
+  "seed": 42,
+  "num_epochs": 3,
+  "batch_size": 64,
+  "group_size": 4,
+  "clip_eps": 0.2,
+  "inner_epochs": 1,
+  "sample_temperature": 1.0,
+  "sample_top_p": 0.95,
+  "grad_clip": 1.0,
+  "train_samples": 200,
+  "test_samples": null,
+  "max_new_tokens": 512,
+  "max_prompt_len": 512,
+  "eval_batch_size": 16,
+  "output_dir": "results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr1e-4_seed42",
+  "dtype": "float32",
+  "skip_base_eval": false,
+  "skip_final_eval": false,
+  "smoke": false
+}
+07:17:43 | Loading model Qwen/Qwen2.5-0.5B-Instruct...
+`torch_dtype` is deprecated! Use `dtype` instead!
+07:17:49 | TinyLoRA wrapped: v_dim=12, v_groups=12, modules=96, target_modules=['v_proj', 'o_proj', 'up_proj', 'down_proj']
+07:17:49 | Train: 200, Test: 1319
+07:17:49 | --- Base eval (v=0) ---
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+07:18:28 |   eval 64/1319: running acc=0.3594
+07:19:09 |   eval 128/1319: running acc=0.3828
+07:19:50 |   eval 192/1319: running acc=0.4115
+07:20:29 |   eval 256/1319: running acc=0.4219
+07:21:08 |   eval 320/1319: running acc=0.4344
+07:21:48 |   eval 384/1319: running acc=0.4271
+07:22:28 |   eval 448/1319: running acc=0.4308
+07:23:07 |   eval 512/1319: running acc=0.4414
+07:23:44 |   eval 576/1319: running acc=0.4375
+07:24:21 |   eval 640/1319: running acc=0.4344
+07:24:58 |   eval 704/1319: running acc=0.4332
+07:25:37 |   eval 768/1319: running acc=0.4349
+07:26:16 |   eval 832/1319: running acc=0.4327
+07:26:52 |   eval 896/1319: running acc=0.4408
+07:27:28 |   eval 960/1319: running acc=0.4385
+07:28:09 |   eval 1024/1319: running acc=0.4326
+07:28:49 |   eval 1088/1319: running acc=0.4292
+07:29:30 |   eval 1152/1319: running acc=0.4236
+07:30:11 |   eval 1216/1319: running acc=0.4235
+07:30:49 |   eval 1280/1319: running acc=0.4211
+07:31:13 |   eval 1319/1319: running acc=0.4215
+07:31:13 | Base accuracy: 0.4215 (803.2s)
+07:31:13 | --- GRPO Training (lr=0.0001, seed=42) ---
+  ep 1/3 batch 1/4: reward=0.3516 loss=0.0000 ratio=1.0000 kl=-0.0000
+  ep 1/3 batch 2/4: reward=0.3711 loss=-0.0000 ratio=1.0000 kl=-0.0000
+  ep 1/3 batch 3/4: reward=0.2812 loss=0.0000 ratio=1.0000 kl=0.0000
+  ep 1/3 batch 4/4: reward=0.3125 loss=-0.0000 ratio=1.0000 kl=-0.0000
+Epoch 1 done: mean_reward=0.3337
+  ep 2/3 batch 1/4: reward=0.3789 loss=-0.0000 ratio=1.0000 kl=-0.0000
+  ep 2/3 batch 2/4: reward=0.3633 loss=0.0000 ratio=1.0000 kl=0.0000
+  ep 2/3 batch 3/4: reward=0.2734 loss=-0.0000 ratio=1.0000 kl=0.0000
+  ep 2/3 batch 4/4: reward=0.2188 loss=0.0000 ratio=1.0000 kl=-0.0000
+Epoch 2 done: mean_reward=0.3337
+  ep 3/3 batch 1/4: reward=0.3555 loss=-0.0000 ratio=1.0000 kl=-0.0000
+  ep 3/3 batch 2/4: reward=0.3281 loss=-0.0000 ratio=1.0000 kl=-0.0000
+  ep 3/3 batch 3/4: reward=0.3164 loss=0.0000 ratio=1.0000 kl=0.0000
+  ep 3/3 batch 4/4: reward=0.3750 loss=-0.0000 ratio=1.0000 kl=-0.0000
+Epoch 3 done: mean_reward=0.3350
+08:44:09 | Training took 4376.4s
+08:44:09 | --- Final eval ---
+08:44:48 |   eval 64/1319: running acc=0.3750
+08:45:29 |   eval 128/1319: running acc=0.3906
+08:46:10 |   eval 192/1319: running acc=0.4167
+08:46:48 |   eval 256/1319: running acc=0.4258
+08:47:27 |   eval 320/1319: running acc=0.4375
+08:48:07 |   eval 384/1319: running acc=0.4297
+08:48:47 |   eval 448/1319: running acc=0.4308
+08:49:27 |   eval 512/1319: running acc=0.4414
+08:50:04 |   eval 576/1319: running acc=0.4375
+08:50:41 |   eval 640/1319: running acc=0.4328
+08:51:18 |   eval 704/1319: running acc=0.4304
+08:51:57 |   eval 768/1319: running acc=0.4323
+08:52:37 |   eval 832/1319: running acc=0.4291
+08:53:12 |   eval 896/1319: running acc=0.4386
+08:53:49 |   eval 960/1319: running acc=0.4365
+08:54:30 |   eval 1024/1319: running acc=0.4307
+08:55:10 |   eval 1088/1319: running acc=0.4274
+08:55:50 |   eval 1152/1319: running acc=0.4227
+08:56:32 |   eval 1216/1319: running acc=0.4227
+08:57:09 |   eval 1280/1319: running acc=0.4203
+08:57:33 |   eval 1319/1319: running acc=0.4208
+08:57:33 | Final accuracy: 0.4208 (803.6s)
+08:57:33 | Improvement: 0.4215 -> 0.4208 (Δ=-0.0008)
+08:57:33 | Results saved to results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr1e-4_seed42/results.json
+[run]  lr=2e-4 seed=42 -> results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr2e-4_seed42
+08:57:34 | Args: {
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dataset": "gsm8k",
+  "rank": 2,
+  "u": 1,
+  "ntie": 10,
+  "target_modules": "v_proj,o_proj,up_proj,down_proj",
+  "lr": 0.0002,
+  "seed": 42,
+  "num_epochs": 3,
+  "batch_size": 64,
+  "group_size": 4,
+  "clip_eps": 0.2,
+  "inner_epochs": 1,
+  "sample_temperature": 1.0,
+  "sample_top_p": 0.95,
+  "grad_clip": 1.0,
+  "train_samples": 200,
+  "test_samples": null,
+  "max_new_tokens": 512,
+  "max_prompt_len": 512,
+  "eval_batch_size": 16,
+  "output_dir": "results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr2e-4_seed42",
+  "dtype": "float32",
+  "skip_base_eval": false,
+  "skip_final_eval": false,
+  "smoke": false
+}
+08:57:34 | Loading model Qwen/Qwen2.5-0.5B-Instruct...
+`torch_dtype` is deprecated! Use `dtype` instead!
+08:57:41 | TinyLoRA wrapped: v_dim=12, v_groups=12, modules=96, target_modules=['v_proj', 'o_proj', 'up_proj', 'down_proj']
+08:57:41 | Train: 200, Test: 1319
+08:57:41 | --- Base eval (v=0) ---
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+08:58:20 |   eval 64/1319: running acc=0.3594
+08:59:00 |   eval 128/1319: running acc=0.3828
+08:59:41 |   eval 192/1319: running acc=0.4115
+09:00:20 |   eval 256/1319: running acc=0.4219
+09:00:58 |   eval 320/1319: running acc=0.4344
+09:01:38 |   eval 384/1319: running acc=0.4271
+09:02:18 |   eval 448/1319: running acc=0.4308
+09:02:57 |   eval 512/1319: running acc=0.4414
+09:03:34 |   eval 576/1319: running acc=0.4375
+09:04:10 |   eval 640/1319: running acc=0.4344
+09:04:47 |   eval 704/1319: running acc=0.4332
+09:05:26 |   eval 768/1319: running acc=0.4349
+09:06:05 |   eval 832/1319: running acc=0.4327
+09:06:40 |   eval 896/1319: running acc=0.4408
+09:07:16 |   eval 960/1319: running acc=0.4385
+09:07:57 |   eval 1024/1319: running acc=0.4326
+09:08:37 |   eval 1088/1319: running acc=0.4292
+09:09:17 |   eval 1152/1319: running acc=0.4236
+09:09:58 |   eval 1216/1319: running acc=0.4235
+09:10:36 |   eval 1280/1319: running acc=0.4211
+09:11:00 |   eval 1319/1319: running acc=0.4215
+09:11:00 | Base accuracy: 0.4215 (798.9s)
+09:11:00 | --- GRPO Training (lr=0.0002, seed=42) ---
+  ep 1/3 batch 1/4: reward=0.3516 loss=0.0000 ratio=1.0000 kl=-0.0000
+  ep 1/3 batch 2/4: reward=0.3867 loss=-0.0000 ratio=1.0000 kl=-0.0000
+  ep 1/3 batch 3/4: reward=0.3047 loss=0.0000 ratio=1.0000 kl=0.0000
+  ep 1/3 batch 4/4: reward=0.2812 loss=-0.0000 ratio=1.0000 kl=-0.0000
+Epoch 1 done: mean_reward=0.3450
+  ep 2/3 batch 1/4: reward=0.3555 loss=0.0000 ratio=1.0000 kl=0.0000
+  ep 2/3 batch 2/4: reward=0.3633 loss=-0.0000 ratio=1.0000 kl=0.0000
+  ep 2/3 batch 3/4: reward=0.3008 loss=-0.0000 ratio=1.0000 kl=-0.0000
+  ep 2/3 batch 4/4: reward=0.4062 loss=0.0000 ratio=1.0000 kl=0.0000
+Epoch 2 done: mean_reward=0.3425
+  ep 3/3 batch 1/4: reward=0.4141 loss=-0.0000 ratio=1.0000 kl=0.0000
+  ep 3/3 batch 2/4: reward=0.3125 loss=0.0000 ratio=1.0000 kl=-0.0000
+  ep 3/3 batch 3/4: reward=0.3281 loss=-0.0000 ratio=1.0000 kl=-0.0000
+  ep 3/3 batch 4/4: reward=0.2812 loss=-0.0000 ratio=1.0000 kl=-0.0000
+Epoch 3 done: mean_reward=0.3488
+10:23:06 | Training took 4326.1s
+10:23:06 | --- Final eval ---
+10:23:44 |   eval 64/1319: running acc=0.3750
+10:24:25 |   eval 128/1319: running acc=0.3984
+10:25:06 |   eval 192/1319: running acc=0.4219
+10:25:43 |   eval 256/1319: running acc=0.4375
+10:26:21 |   eval 320/1319: running acc=0.4469
+10:27:01 |   eval 384/1319: running acc=0.4375
+10:27:41 |   eval 448/1319: running acc=0.4375
+10:28:20 |   eval 512/1319: running acc=0.4473
+10:28:57 |   eval 576/1319: running acc=0.4444
+10:29:33 |   eval 640/1319: running acc=0.4391
+10:30:10 |   eval 704/1319: running acc=0.4361
+10:30:48 |   eval 768/1319: running acc=0.4401
+10:31:29 |   eval 832/1319: running acc=0.4363
+10:32:05 |   eval 896/1319: running acc=0.4453
+10:32:41 |   eval 960/1319: running acc=0.4427
+10:33:22 |   eval 1024/1319: running acc=0.4365
+10:34:02 |   eval 1088/1319: running acc=0.4347
+10:34:42 |   eval 1152/1319: running acc=0.4297
+10:35:24 |   eval 1216/1319: running acc=0.4293
+10:36:01 |   eval 1280/1319: running acc=0.4273
+10:36:25 |   eval 1319/1319: running acc=0.4284
+10:36:25 | Final accuracy: 0.4284 (798.7s)
+10:36:25 | Improvement: 0.4215 -> 0.4284 (Δ=+0.0068)
+10:36:25 | Results saved to results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr2e-4_seed42/results.json
+
+== Sweep done. Results: results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k ==

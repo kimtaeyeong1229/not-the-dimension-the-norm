@@ -1,0 +1,209 @@
+00:36:19 | Args: {
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dataset": "gsm8k",
+  "rank": 2,
+  "u": 1,
+  "ntie": 10,
+  "target_modules": "v_proj,o_proj,up_proj,down_proj",
+  "lr": 0.0002,
+  "seed": 42,
+  "num_epochs": 25,
+  "batch_size": 64,
+  "group_size": 8,
+  "clip_eps": 0.2,
+  "inner_epochs": 1,
+  "kl_beta": 0.001,
+  "sample_temperature": 1.0,
+  "sample_top_p": 0.95,
+  "grad_clip": 1.0,
+  "train_samples": 200,
+  "test_samples": null,
+  "max_new_tokens": 512,
+  "max_prompt_len": 512,
+  "eval_batch_size": 16,
+  "output_dir": "results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/scaleup_G8_kl0.001_25ep_seed42",
+  "dtype": "float32",
+  "skip_base_eval": false,
+  "skip_final_eval": false,
+  "smoke": false
+}
+00:36:19 | Loading model Qwen/Qwen2.5-0.5B-Instruct...
+`torch_dtype` is deprecated! Use `dtype` instead!
+00:36:26 | TinyLoRA wrapped: v_dim=12, v_groups=12, modules=96, target_modules=['v_proj', 'o_proj', 'up_proj', 'down_proj']
+00:36:26 | Train: 200, Test: 1319
+00:36:26 | --- Base eval (v=0) ---
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+00:37:04 |   eval 64/1319: running acc=0.3594
+00:37:45 |   eval 128/1319: running acc=0.3828
+00:38:26 |   eval 192/1319: running acc=0.4115
+00:39:05 |   eval 256/1319: running acc=0.4219
+00:39:44 |   eval 320/1319: running acc=0.4344
+00:40:24 |   eval 384/1319: running acc=0.4271
+00:41:04 |   eval 448/1319: running acc=0.4308
+00:41:43 |   eval 512/1319: running acc=0.4414
+00:42:21 |   eval 576/1319: running acc=0.4375
+00:42:58 |   eval 640/1319: running acc=0.4344
+00:43:34 |   eval 704/1319: running acc=0.4332
+00:44:13 |   eval 768/1319: running acc=0.4349
+00:44:53 |   eval 832/1319: running acc=0.4327
+00:45:28 |   eval 896/1319: running acc=0.4408
+00:46:04 |   eval 960/1319: running acc=0.4385
+00:46:45 |   eval 1024/1319: running acc=0.4326
+00:47:25 |   eval 1088/1319: running acc=0.4292
+00:48:06 |   eval 1152/1319: running acc=0.4236
+00:48:47 |   eval 1216/1319: running acc=0.4235
+00:49:25 |   eval 1280/1319: running acc=0.4211
+00:49:49 |   eval 1319/1319: running acc=0.4215
+00:49:49 | Base accuracy: 0.4215 (803.3s)
+00:49:49 | --- GRPO Training (lr=0.0002, seed=42) ---
+  ep 1/25 batch 1/4: reward=0.3438 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=-0.0000
+  ep 1/25 batch 2/4: reward=0.3926 loss=-0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 1/25 batch 3/4: reward=0.3281 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 1/25 batch 4/4: reward=0.3594 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+Epoch 1 done: mean_reward=0.3550
+  ep 2/25 batch 1/4: reward=0.3594 loss=-0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 2/25 batch 2/4: reward=0.3555 loss=-0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+  ep 2/25 batch 3/4: reward=0.2988 loss=-0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+  ep 2/25 batch 4/4: reward=0.3594 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+Epoch 2 done: mean_reward=0.3387
+  ep 3/25 batch 1/4: reward=0.3945 loss=-0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 3/25 batch 2/4: reward=0.3145 loss=-0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+  ep 3/25 batch 3/4: reward=0.3164 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 3/25 batch 4/4: reward=0.3594 loss=-0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+Epoch 3 done: mean_reward=0.3425
+  ep 4/25 batch 1/4: reward=0.2539 loss=-0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 4/25 batch 2/4: reward=0.3711 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+  ep 4/25 batch 3/4: reward=0.4043 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 4/25 batch 4/4: reward=0.2031 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+Epoch 4 done: mean_reward=0.3375
+  ep 5/25 batch 1/4: reward=0.2617 loss=-0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 5/25 batch 2/4: reward=0.3555 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+  ep 5/25 batch 3/4: reward=0.4160 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 5/25 batch 4/4: reward=0.2188 loss=-0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+Epoch 5 done: mean_reward=0.3394
+  ep 6/25 batch 1/4: reward=0.4102 loss=-0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+  ep 6/25 batch 2/4: reward=0.2598 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+  ep 6/25 batch 3/4: reward=0.3125 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 6/25 batch 4/4: reward=0.3594 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+Epoch 6 done: mean_reward=0.3287
+  ep 7/25 batch 1/4: reward=0.3691 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 7/25 batch 2/4: reward=0.2852 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 7/25 batch 3/4: reward=0.3828 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 7/25 batch 4/4: reward=0.5312 loss=-0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+Epoch 7 done: mean_reward=0.3531
+  ep 8/25 batch 1/4: reward=0.3809 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 8/25 batch 2/4: reward=0.3105 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 8/25 batch 3/4: reward=0.3145 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 8/25 batch 4/4: reward=0.4219 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+Epoch 8 done: mean_reward=0.3387
+  ep 9/25 batch 1/4: reward=0.3125 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 9/25 batch 2/4: reward=0.3809 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 9/25 batch 3/4: reward=0.3242 loss=-0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 9/25 batch 4/4: reward=0.4844 loss=-0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+Epoch 9 done: mean_reward=0.3450
+  ep 10/25 batch 1/4: reward=0.3613 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+  ep 10/25 batch 2/4: reward=0.3047 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+  ep 10/25 batch 3/4: reward=0.3750 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+  ep 10/25 batch 4/4: reward=0.2500 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+Epoch 10 done: mean_reward=0.3431
+  ep 11/25 batch 1/4: reward=0.2930 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 11/25 batch 2/4: reward=0.3984 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+  ep 11/25 batch 3/4: reward=0.3184 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+  ep 11/25 batch 4/4: reward=0.3281 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+Epoch 11 done: mean_reward=0.3362
+  ep 12/25 batch 1/4: reward=0.3613 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0000
+  ep 12/25 batch 2/4: reward=0.3066 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+  ep 12/25 batch 3/4: reward=0.2988 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+  ep 12/25 batch 4/4: reward=0.5000 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+Epoch 12 done: mean_reward=0.3294
+  ep 13/25 batch 1/4: reward=0.3574 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+  ep 13/25 batch 2/4: reward=0.3594 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0001
+  ep 13/25 batch 3/4: reward=0.2676 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0001
+  ep 13/25 batch 4/4: reward=0.6250 loss=-0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0000
+Epoch 13 done: mean_reward=0.3400
+  ep 14/25 batch 1/4: reward=0.3555 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0001
+  ep 14/25 batch 2/4: reward=0.3516 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0001
+  ep 14/25 batch 3/4: reward=0.3359 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+  ep 14/25 batch 4/4: reward=0.2656 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0001
+Epoch 14 done: mean_reward=0.3444
+  ep 15/25 batch 1/4: reward=0.3418 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+  ep 15/25 batch 2/4: reward=0.2773 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+  ep 15/25 batch 3/4: reward=0.3301 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0001
+  ep 15/25 batch 4/4: reward=0.5312 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+Epoch 15 done: mean_reward=0.3250
+  ep 16/25 batch 1/4: reward=0.3203 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+  ep 16/25 batch 2/4: reward=0.3711 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+  ep 16/25 batch 3/4: reward=0.3320 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+  ep 16/25 batch 4/4: reward=0.5312 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0001
+Epoch 16 done: mean_reward=0.3488
+  ep 17/25 batch 1/4: reward=0.3223 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+  ep 17/25 batch 2/4: reward=0.4277 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+  ep 17/25 batch 3/4: reward=0.3066 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+  ep 17/25 batch 4/4: reward=0.2812 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+Epoch 17 done: mean_reward=0.3494
+  ep 18/25 batch 1/4: reward=0.3926 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0001
+  ep 18/25 batch 2/4: reward=0.3145 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+  ep 18/25 batch 3/4: reward=0.3184 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+  ep 18/25 batch 4/4: reward=0.3594 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+Epoch 18 done: mean_reward=0.3425
+  ep 19/25 batch 1/4: reward=0.4004 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+  ep 19/25 batch 2/4: reward=0.3242 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+  ep 19/25 batch 3/4: reward=0.2871 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+  ep 19/25 batch 4/4: reward=0.3594 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+Epoch 19 done: mean_reward=0.3381
+  ep 20/25 batch 1/4: reward=0.3535 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0001
+  ep 20/25 batch 2/4: reward=0.4121 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+  ep 20/25 batch 3/4: reward=0.2852 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0001
+  ep 20/25 batch 4/4: reward=0.4062 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+Epoch 20 done: mean_reward=0.3525
+  ep 21/25 batch 1/4: reward=0.3652 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0001
+  ep 21/25 batch 2/4: reward=0.3105 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0001
+  ep 21/25 batch 3/4: reward=0.3184 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0002
+  ep 21/25 batch 4/4: reward=0.3281 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0002
+Epoch 21 done: mean_reward=0.3312
+  ep 22/25 batch 1/4: reward=0.3438 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0002
+  ep 22/25 batch 2/4: reward=0.3027 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0002
+  ep 22/25 batch 3/4: reward=0.3438 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0002
+  ep 22/25 batch 4/4: reward=0.2656 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0001
+Epoch 22 done: mean_reward=0.3275
+  ep 23/25 batch 1/4: reward=0.3672 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0002
+  ep 23/25 batch 2/4: reward=0.3281 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0002
+  ep 23/25 batch 3/4: reward=0.3418 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0002
+  ep 23/25 batch 4/4: reward=0.4219 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0002
+Epoch 23 done: mean_reward=0.3488
+  ep 24/25 batch 1/4: reward=0.2695 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0002
+  ep 24/25 batch 2/4: reward=0.3262 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0002
+  ep 24/25 batch 3/4: reward=0.4004 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0002
+  ep 24/25 batch 4/4: reward=0.3281 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0002
+Epoch 24 done: mean_reward=0.3319
+  ep 25/25 batch 1/4: reward=0.3301 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0002
+  ep 25/25 batch 2/4: reward=0.3535 loss=0.0000 ratio=1.0000 kl=-0.0000 ref_kl=0.0002
+  ep 25/25 batch 3/4: reward=0.3633 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0002
+  ep 25/25 batch 4/4: reward=0.3906 loss=0.0000 ratio=1.0000 kl=0.0000 ref_kl=0.0002
+Epoch 25 done: mean_reward=0.3506
+13:02:57 | Training took 43988.1s
+13:02:57 | --- Final eval ---
+13:03:35 |   eval 64/1319: running acc=0.3594
+13:04:13 |   eval 128/1319: running acc=0.3750
+13:04:55 |   eval 192/1319: running acc=0.4219
+13:05:34 |   eval 256/1319: running acc=0.4297
+13:06:14 |   eval 320/1319: running acc=0.4375
+13:06:54 |   eval 384/1319: running acc=0.4401
+13:07:34 |   eval 448/1319: running acc=0.4353
+13:08:14 |   eval 512/1319: running acc=0.4434
+13:08:51 |   eval 576/1319: running acc=0.4392
+13:09:29 |   eval 640/1319: running acc=0.4344
+13:10:09 |   eval 704/1319: running acc=0.4318
+13:10:48 |   eval 768/1319: running acc=0.4362
+13:11:29 |   eval 832/1319: running acc=0.4315
+13:12:07 |   eval 896/1319: running acc=0.4420
+13:12:45 |   eval 960/1319: running acc=0.4375
+13:13:26 |   eval 1024/1319: running acc=0.4336
+13:14:05 |   eval 1088/1319: running acc=0.4347
+13:14:44 |   eval 1152/1319: running acc=0.4323
+13:15:26 |   eval 1216/1319: running acc=0.4359
+13:16:06 |   eval 1280/1319: running acc=0.4320
+13:16:31 |   eval 1319/1319: running acc=0.4329
+13:16:31 | Final accuracy: 0.4329 (814.2s)
+13:16:31 | Improvement: 0.4215 -> 0.4329 (Δ=+0.0114)
+13:16:31 | Results saved to results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/scaleup_G8_kl0.001_25ep_seed42/results.json

@@ -1,0 +1,57 @@
+{
+  "args": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "dataset": "gsm8k",
+    "rank": 2,
+    "u": 1,
+    "ntie": 10,
+    "target_modules": "v_proj,o_proj,up_proj,down_proj",
+    "lr": 0.0001,
+    "seed": 42,
+    "num_epochs": 1,
+    "batch_size": 20,
+    "group_size": 4,
+    "clip_eps": 0.2,
+    "inner_epochs": 1,
+    "sample_temperature": 1.0,
+    "sample_top_p": 0.95,
+    "grad_clip": 1.0,
+    "train_samples": 20,
+    "test_samples": 20,
+    "max_new_tokens": 384,
+    "max_prompt_len": 512,
+    "eval_batch_size": 16,
+    "output_dir": "results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/midsmoke",
+    "dtype": "float32",
+    "skip_base_eval": false,
+    "skip_final_eval": false,
+    "smoke": false
+  },
+  "v_dim": 12,
+  "base_accuracy": 0.25,
+  "final_accuracy": 0.25,
+  "improvement": 0.0,
+  "train_time_sec": 120.75273299217224,
+  "history": [
+    {
+      "epoch": 1,
+      "mean_reward": 0.2625,
+      "mean_loss": 0.00983588919043541,
+      "mean_ratio": 0.9803544342517853
+    }
+  ],
+  "v_final": [
+    9.999920439440757e-05,
+    9.99934200081043e-05,
+    -9.999959729611874e-05,
+    9.999950270866975e-05,
+    -9.999892063206062e-05,
+    9.999938629334792e-05,
+    -9.999515896197408e-05,
+    -9.999718895414844e-05,
+    9.999977919505909e-05,
+    9.999969915952533e-05,
+    -9.999873873312026e-05,
+    9.999917529057711e-05
+  ]
+}

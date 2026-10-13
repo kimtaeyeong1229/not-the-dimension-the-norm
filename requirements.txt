@@ -1,0 +1,11 @@
+# Lists only additional app-specific dependencies.
+# torch / torchvision / torchaudio / vllm / ray / numpy / transformers are
+# provided in consistent versions by the official vLLM base image (vllm/vllm-openai:v0.8.5),
+# so they are not reinstalled here (reinstalling conflicts with the base).
+datasets==4.8.4
+accelerate==1.13.0
+scipy==1.17.1
+scikit-learn==1.8.0
+matplotlib==3.9.2
+tqdm
+pandas

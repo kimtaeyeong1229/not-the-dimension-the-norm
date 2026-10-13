@@ -1,0 +1,147 @@
+{
+  "mode": "global",
+  "args": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "dataset": "gsm8k",
+    "mode": "global",
+    "train_samples": 50,
+    "test_samples": 150,
+    "rank": 2,
+    "ntie": 10,
+    "population_size": 20,
+    "sigma_values": "0.01,0.05,0.1,0.5,1.0",
+    "top_k_ratios": "0.25",
+    "seed": 42,
+    "num_engines": 2,
+    "gpu_memory": 0.4,
+    "max_tokens": 512,
+    "output_dir": "results/reviewexp/nm/_probe_global"
+  },
+  "init": {
+    "mode": "global",
+    "v_dim": 12,
+    "modules": 96,
+    "mean_ref_norm": 5.100244052708149,
+    "mean_mp_norm": 72790.46862792969,
+    "alpha_example": 7.006747104182246e-05
+  },
+  "base_train_accuracy": 0.6,
+  "base_test_accuracy": 0.42,
+  "solution_density_0": 0.4,
+  "best_train_score": 0.66,
+  "ensemble_results": {
+    "1": {
+      "accuracy": 0.41333333333333333,
+      "correct": 62,
+      "total": 150
+    },
+    "5": {
+      "accuracy": 0.4266666666666667,
+      "correct": 64,
+      "total": 150
+    }
+  },
+  "all_scores": [
+    {
+      "seed": 1662057944,
+      "sigma": 0.01,
+      "score": 0.64
+    },
+    {
+      "seed": 1540770716,
+      "sigma": 0.05,
+      "score": 0.64
+    },
+    {
+      "seed": 432652531,
+      "sigma": 0.1,
+      "score": 0.62
+    },
+    {
+      "seed": 2095133038,
+      "sigma": 0.5,
+      "score": 0.58
+    },
+    {
+      "seed": 1803345590,
+      "sigma": 1.0,
+      "score": 0.34
+    },
+    {
+      "seed": 1634535058,
+      "sigma": 0.01,
+      "score": 0.56
+    },
+    {
+      "seed": 275121930,
+      "sigma": 0.05,
+      "score": 0.62
+    },
+    {
+      "seed": 191664962,
+      "sigma": 0.1,
+      "score": 0.56
+    },
+    {
+      "seed": 1405681621,
+      "sigma": 0.5,
+      "score": 0.52
+    },
+    {
+      "seed": 1102145671,
+      "sigma": 1.0,
+      "score": 0.18
+    },
+    {
+      "seed": 929893131,
+      "sigma": 0.01,
+      "score": 0.58
+    },
+    {
+      "seed": 184566853,
+      "sigma": 0.05,
+      "score": 0.62
+    },
+    {
+      "seed": 967196436,
+      "sigma": 0.1,
+      "score": 0.62
+    },
+    {
+      "seed": 1843824980,
+      "sigma": 0.5,
+      "score": 0.22
+    },
+    {
+      "seed": 202244313,
+      "sigma": 1.0,
+      "score": 0.02
+    },
+    {
+      "seed": 1580016179,
+      "sigma": 0.01,
+      "score": 0.58
+    },
+    {
+      "seed": 1688060238,
+      "sigma": 0.05,
+      "score": 0.66
+    },
+    {
+      "seed": 942484265,
+      "sigma": 0.1,
+      "score": 0.6
+    },
+    {
+      "seed": 1497586430,
+      "sigma": 0.5,
+      "score": 0.02
+    },
+    {
+      "seed": 1130604993,
+      "sigma": 1.0,
+      "score": 0.1
+    }
+  ],
+  "end_time": "2026-07-20T06:52:33.447032"
+}

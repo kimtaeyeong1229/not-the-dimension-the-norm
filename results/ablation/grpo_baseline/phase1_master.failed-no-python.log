@@ -1,0 +1,22 @@
+== TinyLoRA+GRPO sweep ==
+model=Qwen/Qwen2.5-0.5B-Instruct dataset=gsm8k
+lrs=[1e-7 1e-6 1e-5 1e-4 2e-4] seeds=[42]
+epochs=3 batch=64 group=4 train=200
+
+[run]  lr=1e-7 seed=42 -> results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr1e-7_seed42
+ablation/grpo_baseline/run_all.sh: line 49: python: command not found
+[fail] lr=1e-7 seed=42 exited with 127 — continuing
+[run]  lr=1e-6 seed=42 -> results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr1e-6_seed42
+ablation/grpo_baseline/run_all.sh: line 49: python: command not found
+[fail] lr=1e-6 seed=42 exited with 127 — continuing
+[run]  lr=1e-5 seed=42 -> results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr1e-5_seed42
+ablation/grpo_baseline/run_all.sh: line 49: python: command not found
+[fail] lr=1e-5 seed=42 exited with 127 — continuing
+[run]  lr=1e-4 seed=42 -> results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr1e-4_seed42
+ablation/grpo_baseline/run_all.sh: line 49: python: command not found
+[fail] lr=1e-4 seed=42 exited with 127 — continuing
+[run]  lr=2e-4 seed=42 -> results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr2e-4_seed42
+ablation/grpo_baseline/run_all.sh: line 49: python: command not found
+[fail] lr=2e-4 seed=42 exited with 127 — continuing
+
+== Sweep done. Results: results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k ==

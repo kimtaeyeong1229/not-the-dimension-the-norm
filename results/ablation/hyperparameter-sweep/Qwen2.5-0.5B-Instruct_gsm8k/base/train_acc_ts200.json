@@ -1,0 +1,6 @@
+{
+  "accuracy": 0.565,
+  "n": 200,
+  "train_samples": 200,
+  "source": "/workspace/results/Qwen2.5-0.5B-Instruct_gsm8k/steps/base_eval.json"
+}

@@ -1,0 +1,134 @@
+{
+  "best_layer": 21,
+  "per_layer": [
+    {
+      "layer": 12,
+      "ari_sae_vs_truth": 0.03830757149150529,
+      "nmi_sae_vs_truth": 0.040202893703609466,
+      "sil_sae": 0.09151642769575119,
+      "ari_sy_vs_sae": 0.044757399842327815,
+      "nmi_sy_vs_sae": 0.04419838071775164,
+      "sae_density": 0.4304474377241291,
+      "active_per_spec": 14104.901639344262
+    },
+    {
+      "layer": 15,
+      "ari_sae_vs_truth": 0.0744699189794863,
+      "nmi_sae_vs_truth": 0.06689538498623801,
+      "sil_sae": 0.2074485719203949,
+      "ari_sy_vs_sae": 0.08191786712534939,
+      "nmi_sy_vs_sae": 0.07161826571809722,
+      "sae_density": 0.3503913254034324,
+      "active_per_spec": 11481.622950819672
+    },
+    {
+      "layer": 18,
+      "ari_sae_vs_truth": 0.20435215692284117,
+      "nmi_sae_vs_truth": 0.1645216315945078,
+      "sil_sae": 0.23070722818374634,
+      "ari_sy_vs_sae": 0.21298785076873455,
+      "nmi_sy_vs_sae": 0.17052539161997385,
+      "sae_density": 0.22226402407786885,
+      "active_per_spec": 7283.147540983607
+    },
+    {
+      "layer": 21,
+      "ari_sae_vs_truth": 0.3097367161321206,
+      "nmi_sae_vs_truth": 0.2585712339764497,
+      "sil_sae": 0.29870831966400146,
+      "ari_sy_vs_sae": 0.3182160128962923,
+      "nmi_sy_vs_sae": 0.264197359084779,
+      "sae_density": 0.1088191798475922,
+      "active_per_spec": 3565.7868852459014
+    }
+  ],
+  "n_points": 61,
+  "sy_ari_vs_truth": 1.0,
+  "medium_top_features": {
+    "more_medium_than_fw": [
+      {
+        "feat": 28511,
+        "med_mean": 0.011627759784460068,
+        "fw_mean": 0.004364361055195332,
+        "delta": 0.007263398729264736,
+        "label": "phrases emphasizing the impact of financial support or resources on outcomes"
+      },
+      {
+        "feat": 8249,
+        "med_mean": 0.010478530079126358,
+        "fw_mean": 0.004384681116789579,
+        "delta": 0.006093848962336779,
+        "label": "references to the word \"mouth\" in various contexts"
+      },
+      {
+        "feat": 19296,
+        "med_mean": 0.011670657433569431,
+        "fw_mean": 0.005965153221040964,
+        "delta": 0.005705504212528467,
+        "label": "mentions of women's participation and representation in various sectors, particularly in manufacturing and politics"
+      },
+      {
+        "feat": 27934,
+        "med_mean": 0.01185128279030323,
+        "fw_mean": 0.006457357667386532,
+        "delta": 0.0053939251229166985,
+        "label": "references to artistic influences and heritage in creative work"
+      },
+      {
+        "feat": 8344,
+        "med_mean": 0.011216836050152779,
+        "fw_mean": 0.005865809973329306,
+        "delta": 0.005351026076823473,
+        "label": "phrases related to awards and competitions"
+      }
+    ],
+    "more_fw_than_medium": [
+      {
+        "feat": 30261,
+        "med_mean": 0.00076991569949314,
+        "fw_mean": 0.00710535142570734,
+        "delta": -0.006335435900837183,
+        "label": "the word \"and\" and references to personal connections"
+      },
+      {
+        "feat": 29034,
+        "med_mean": 0.0007721735746599734,
+        "fw_mean": 0.006789257284253836,
+        "delta": -0.006017083767801523,
+        "label": "references to the quantity \"thousand\" and its variations"
+      },
+      {
+        "feat": 20678,
+        "med_mean": 0.00153983139898628,
+        "fw_mean": 0.007471117191016674,
+        "delta": -0.005931285675615072,
+        "label": "the presence of contact-related terms and phrases"
+      },
+      {
+        "feat": 19089,
+        "med_mean": 0.0,
+        "fw_mean": 0.0056039029732346535,
+        "delta": -0.0056039029732346535,
+        "label": "concepts related to success and prosperity"
+      },
+      {
+        "feat": 27426,
+        "med_mean": 0.00076991569949314,
+        "fw_mean": 0.006353497970849276,
+        "delta": -0.005583582445979118,
+        "label": "terms related to service providers and offerings"
+      }
+    ]
+  },
+  "behavioural": {
+    "n_problems": 100,
+    "ari_beh_vs_truth": 0.23708358077431466,
+    "nmi_beh_vs_truth": 0.18906529124301494,
+    "sil_beh": 0.22256366908550262,
+    "per_group_mean_acc": {
+      "base": 0.25,
+      "medium": 0.24500000476837158,
+      "fw": 0.23233333230018616
+    }
+  }
+}

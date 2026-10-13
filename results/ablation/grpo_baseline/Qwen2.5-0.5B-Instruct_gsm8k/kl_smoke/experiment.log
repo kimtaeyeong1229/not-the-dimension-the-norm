@@ -1,0 +1,35 @@
+00:33:56 | Args: {
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dataset": "gsm8k",
+  "rank": 2,
+  "u": 1,
+  "ntie": 10,
+  "target_modules": "v_proj,o_proj,up_proj,down_proj",
+  "lr": 0.0002,
+  "seed": 42,
+  "num_epochs": 2,
+  "batch_size": 8,
+  "group_size": 8,
+  "clip_eps": 0.2,
+  "inner_epochs": 1,
+  "kl_beta": 0.001,
+  "sample_temperature": 1.0,
+  "sample_top_p": 0.95,
+  "grad_clip": 1.0,
+  "train_samples": 16,
+  "test_samples": 4,
+  "max_new_tokens": 96,
+  "max_prompt_len": 512,
+  "eval_batch_size": 16,
+  "output_dir": "results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/kl_smoke",
+  "dtype": "float32",
+  "skip_base_eval": true,
+  "skip_final_eval": true,
+  "smoke": false
+}
+00:33:56 | Loading model Qwen/Qwen2.5-0.5B-Instruct...
+00:34:03 | TinyLoRA wrapped: v_dim=12, v_groups=12, modules=96, target_modules=['v_proj', 'o_proj', 'up_proj', 'down_proj']
+00:34:03 | Train: 16, Test: 4
+00:34:03 | --- GRPO Training (lr=0.0002, seed=42) ---
+00:35:18 | Training took 74.8s
+00:35:18 | Results saved to results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/kl_smoke/results.json

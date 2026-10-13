@@ -1,0 +1,22 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dataset": "gsm8k",
+  "train_samples": 50,
+  "test_samples": null,
+  "tl_configs": "tiny",
+  "rank": 2,
+  "population_size": 1000,
+  "tl_sigma_values": "0.01,0.05,0.1,0.5,1.0",
+  "fw_sigma_values": "0.001,0.002,0.005",
+  "top_k_ratios": "0.01,0.04,0.05,0.1",
+  "seed": 1,
+  "num_engines": 2,
+  "tp": 1,
+  "precision": "bfloat16",
+  "gpu_memory": 0.4,
+  "cuda_devices": null,
+  "max_tokens": null,
+  "max_model_len": null,
+  "compare_fw": false,
+  "output_dir": "results/reviewexp/1_trainsplit/n50_seed1"
+}

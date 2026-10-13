@@ -1,0 +1,84 @@
+23:45:08 | Treatment: uniform_mean_s  (U,V=svd_prior, S=diag_uniform_mean, P=random_gauss)
+23:45:08 | Args: {
+  "treatment": "uniform_mean_s",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dataset": "gsm8k",
+  "rank": 2,
+  "u": 1,
+  "ntie": 10,
+  "target_modules": "v_proj,o_proj,up_proj,down_proj",
+  "lr": 0.0002,
+  "seed": 42,
+  "num_epochs": 25,
+  "batch_size": 64,
+  "group_size": 8,
+  "clip_eps": 0.2,
+  "inner_epochs": 1,
+  "kl_beta": 0.001,
+  "sample_temperature": 1.0,
+  "sample_top_p": 0.95,
+  "grad_clip": 1.0,
+  "train_samples": 200,
+  "test_samples": null,
+  "max_new_tokens": 512,
+  "max_prompt_len": 512,
+  "eval_batch_size": 16,
+  "output_dir": "/home/user/grpo/tinylora_with_neuralThicket/results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/treatment_uniform_mean_s_flopmatched_seed42",
+  "dtype": "float32",
+  "skip_base_eval": false,
+  "skip_final_eval": false,
+  "smoke": false
+}
+23:45:09 | Loading model Qwen/Qwen2.5-0.5B-Instruct...
+23:45:31 | TreatmentTinyLoRA wrapped: v_dim=12, v_groups=12, modules=96, target_modules=['v_proj', 'o_proj', 'up_proj', 'down_proj']
+23:45:31 | Train: 200, Test: 1319
+23:45:31 | --- Base eval (v=0) ---
+23:46:09 |   eval 64/1319: running acc=0.3594
+23:46:50 |   eval 128/1319: running acc=0.3828
+23:47:31 |   eval 192/1319: running acc=0.4115
+23:48:09 |   eval 256/1319: running acc=0.4219
+23:48:48 |   eval 320/1319: running acc=0.4344
+23:49:28 |   eval 384/1319: running acc=0.4271
+23:50:07 |   eval 448/1319: running acc=0.4308
+23:50:46 |   eval 512/1319: running acc=0.4414
+23:51:23 |   eval 576/1319: running acc=0.4375
+23:52:00 |   eval 640/1319: running acc=0.4344
+23:52:36 |   eval 704/1319: running acc=0.4332
+23:53:15 |   eval 768/1319: running acc=0.4349
+23:53:54 |   eval 832/1319: running acc=0.4327
+23:54:29 |   eval 896/1319: running acc=0.4408
+23:55:05 |   eval 960/1319: running acc=0.4385
+23:55:46 |   eval 1024/1319: running acc=0.4326
+23:56:26 |   eval 1088/1319: running acc=0.4292
+23:57:06 |   eval 1152/1319: running acc=0.4236
+23:57:47 |   eval 1216/1319: running acc=0.4235
+23:58:25 |   eval 1280/1319: running acc=0.4211
+23:58:49 |   eval 1319/1319: running acc=0.4215
+23:58:49 | Base accuracy: 0.4215 (797.9s)
+23:58:49 | --- GRPO Training [uniform_mean_s] (lr=0.0002, seed=42, G=8, epochs=25, kl=0.001) ---
+12:25:05 | Training took 44776.1s
+12:25:05 | --- Final eval ---
+12:25:42 |   eval 64/1319: running acc=0.3438
+12:26:22 |   eval 128/1319: running acc=0.3828
+12:27:03 |   eval 192/1319: running acc=0.4115
+12:27:44 |   eval 256/1319: running acc=0.4180
+12:28:23 |   eval 320/1319: running acc=0.4281
+12:29:02 |   eval 384/1319: running acc=0.4245
+12:29:43 |   eval 448/1319: running acc=0.4263
+12:30:21 |   eval 512/1319: running acc=0.4395
+12:30:59 |   eval 576/1319: running acc=0.4340
+12:31:35 |   eval 640/1319: running acc=0.4281
+12:32:13 |   eval 704/1319: running acc=0.4261
+12:32:51 |   eval 768/1319: running acc=0.4284
+12:33:31 |   eval 832/1319: running acc=0.4243
+12:34:07 |   eval 896/1319: running acc=0.4342
+12:34:45 |   eval 960/1319: running acc=0.4323
+12:35:26 |   eval 1024/1319: running acc=0.4277
+12:36:05 |   eval 1088/1319: running acc=0.4256
+12:36:44 |   eval 1152/1319: running acc=0.4227
+12:37:25 |   eval 1216/1319: running acc=0.4219
+12:38:06 |   eval 1280/1319: running acc=0.4188
+12:38:30 |   eval 1319/1319: running acc=0.4185
+12:38:30 | Final accuracy: 0.4185 (805.2s)
+12:38:30 | Improvement: 0.4215 -> 0.4185 (Δ=-0.0030)
+12:38:30 | Results saved to /home/user/grpo/tinylora_with_neuralThicket/results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/treatment_uniform_mean_s_flopmatched_seed42/results.json

@@ -1,0 +1,16 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dataset": "gsm8k",
+  "seeds": "1,2",
+  "configs": "O2_K,O3_N100,O4_N500,O5_N2000,O6_ts50,O7_ts100,O8_ts500,O9_r1,O10_r4,O11_r8,O12_sigma_low,O13_sigma_high",
+  "num_engines": 1,
+  "tp": 1,
+  "precision": "bfloat16",
+  "gpu_memory": 0.85,
+  "num_gpu_blocks_override": 0,
+  "cuda_devices": null,
+  "max_tokens": 1024,
+  "output_dir": "results/hyperparameter-sweep",
+  "smoke_population_cap": 0,
+  "smoke_test_cap": 0
+}

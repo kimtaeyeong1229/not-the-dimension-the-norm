@@ -1,0 +1,67 @@
+{
+  "mode": "per_module",
+  "args": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "dataset": "gsm8k",
+    "mode": "per_module",
+    "train_samples": 16,
+    "test_samples": 16,
+    "rank": 2,
+    "ntie": 10,
+    "population_size": 4,
+    "sigma_values": "0.1,0.5",
+    "top_k_ratios": "0.5",
+    "seed": 42,
+    "num_engines": 2,
+    "gpu_memory": 0.4,
+    "max_tokens": 128,
+    "output_dir": "results/reviewexp/nm/_smoke"
+  },
+  "init": {
+    "mode": "per_module",
+    "v_dim": 12,
+    "modules": 96,
+    "mean_ref_norm": 5.100244052708149,
+    "mean_mp_norm": 72790.46862792969,
+    "alpha_example": 0.0013675868629464372
+  },
+  "base_train_accuracy": 0.0,
+  "base_test_accuracy": 0.0,
+  "solution_density_0": 1.0,
+  "best_train_score": 0.0,
+  "ensemble_results": {
+    "1": {
+      "accuracy": 0.0625,
+      "correct": 1,
+      "total": 16
+    },
+    "2": {
+      "accuracy": 0.0625,
+      "correct": 1,
+      "total": 16
+    }
+  },
+  "all_scores": [
+    {
+      "seed": 942484272,
+      "sigma": 0.1,
+      "score": 0.0
+    },
+    {
+      "seed": 191664963,
+      "sigma": 0.5,
+      "score": 0.0
+    },
+    {
+      "seed": 1405681631,
+      "sigma": 0.1,
+      "score": 0.0
+    },
+    {
+      "seed": 1662057956,
+      "sigma": 0.5,
+      "score": 0.0
+    }
+  ],
+  "end_time": "2026-07-20T06:46:12.343469"
+}

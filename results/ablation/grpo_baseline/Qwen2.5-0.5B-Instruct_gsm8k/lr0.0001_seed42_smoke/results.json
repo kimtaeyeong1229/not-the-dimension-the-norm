@@ -1,0 +1,56 @@
+{
+  "args": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "dataset": "gsm8k",
+    "rank": 2,
+    "u": 1,
+    "ntie": 10,
+    "target_modules": "v_proj,o_proj,up_proj,down_proj",
+    "lr": 0.0001,
+    "seed": 42,
+    "num_epochs": 1,
+    "batch_size": 5,
+    "group_size": 2,
+    "clip_eps": 0.2,
+    "inner_epochs": 1,
+    "sample_temperature": 1.0,
+    "sample_top_p": 0.95,
+    "grad_clip": 1.0,
+    "train_samples": 5,
+    "test_samples": 5,
+    "max_new_tokens": 128,
+    "max_prompt_len": 512,
+    "output_dir": "/workspace/results/grpo_baseline/Qwen2.5-0.5B-Instruct_gsm8k/lr0.0001_seed42_smoke",
+    "dtype": "float32",
+    "skip_base_eval": false,
+    "skip_final_eval": false,
+    "smoke": true
+  },
+  "v_dim": 12,
+  "base_accuracy": 0.0,
+  "final_accuracy": 0.0,
+  "improvement": 0.0,
+  "train_time_sec": 21.527588605880737,
+  "history": [
+    {
+      "epoch": 1,
+      "mean_reward": 0.0,
+      "mean_loss": 0.0,
+      "mean_ratio": 0.9970220565795899
+    }
+  ],
+  "v_final": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

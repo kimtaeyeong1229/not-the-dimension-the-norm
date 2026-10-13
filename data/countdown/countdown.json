@@ -1,0 +1,5002 @@
+[
+  {
+    "numbers": [
+      21,
+      4,
+      1,
+      24
+    ],
+    "target": 42,
+    "ground_truth": "((21 - 4) + 1) + 24"
+  },
+  {
+    "numbers": [
+      5,
+      24,
+      4,
+      22
+    ],
+    "target": 502,
+    "ground_truth": "((5 * 24) * 4) + 22"
+  },
+  {
+    "numbers": [
+      19,
+      14,
+      2,
+      1
+    ],
+    "target": 36,
+    "ground_truth": "((19 + 14) + 2) + 1"
+  },
+  {
+    "numbers": [
+      17,
+      20,
+      1,
+      18
+    ],
+    "target": 666,
+    "ground_truth": "((17 + 20) * 1) * 18"
+  },
+  {
+    "numbers": [
+      23,
+      18,
+      14,
+      8
+    ],
+    "target": 62,
+    "ground_truth": "((23 - 18) * 14) - 8"
+  },
+  {
+    "numbers": [
+      5,
+      7,
+      25,
+      11
+    ],
+    "target": 26,
+    "ground_truth": "((5 + 7) + 25) - 11"
+  },
+  {
+    "numbers": [
+      4,
+      12,
+      12,
+      20
+    ],
+    "target": 80,
+    "ground_truth": "((4 - 12) + 12) * 20"
+  },
+  {
+    "numbers": [
+      15,
+      18,
+      4,
+      13
+    ],
+    "target": 119,
+    "ground_truth": "((15 + 18) * 4) - 13"
+  },
+  {
+    "numbers": [
+      21,
+      20,
+      12,
+      19
+    ],
+    "target": 511,
+    "ground_truth": "((21 + 20) * 12) + 19"
+  },
+  {
+    "numbers": [
+      2,
+      22,
+      8,
+      25
+    ],
+    "target": 13,
+    "ground_truth": "((2 - 22) + 8) + 25"
+  },
+  {
+    "numbers": [
+      4,
+      13,
+      9,
+      15
+    ],
+    "target": 58,
+    "ground_truth": "((4 * 13) - 9) + 15"
+  },
+  {
+    "numbers": [
+      8,
+      6,
+      15,
+      13
+    ],
+    "target": 390,
+    "ground_truth": "((8 - 6) * 15) * 13"
+  },
+  {
+    "numbers": [
+      18,
+      8,
+      22,
+      11
+    ],
+    "target": 59,
+    "ground_truth": "((18 + 8) + 22) + 11"
+  },
+  {
+    "numbers": [
+      11,
+      13,
+      9,
+      3
+    ],
+    "target": 648,
+    "ground_truth": "((11 + 13) * 9) * 3"
+  },
+  {
+    "numbers": [
+      11,
+      7,
+      21,
+      16
+    ],
+    "target": 68,
+    "ground_truth": "((11 - 7) * 21) - 16"
+  },
+  {
+    "numbers": [
+      9,
+      24,
+      19,
+      14
+    ],
+    "target": 183,
+    "ground_truth": "((9 * 24) - 19) - 14"
+  },
+  {
+    "numbers": [
+      8,
+      5,
+      17,
+      16
+    ],
+    "target": 46,
+    "ground_truth": "((8 + 5) + 17) + 16"
+  },
+  {
+    "numbers": [
+      1,
+      22,
+      24,
+      4
+    ],
+    "target": 524,
+    "ground_truth": "((1 * 22) * 24) - 4"
+  },
+  {
+    "numbers": [
+      15,
+      1,
+      24,
+      24
+    ],
+    "target": 360,
+    "ground_truth": "((15 - 1) * 24) + 24"
+  },
+  {
+    "numbers": [
+      1,
+      20,
+      11,
+      16
+    ],
+    "target": 16,
+    "ground_truth": "((1 + 20) + 11) - 16"
+  },
+  {
+    "numbers": [
+      10,
+      8,
+      2,
+      8
+    ],
+    "target": 90,
+    "ground_truth": "((10 * 8) + 2) + 8"
+  },
+  {
+    "numbers": [
+      24,
+      16,
+      3,
+      25
+    ],
+    "target": 412,
+    "ground_truth": "((24 * 16) + 3) + 25"
+  },
+  {
+    "numbers": [
+      22,
+      16,
+      18,
+      6
+    ],
+    "target": 648,
+    "ground_truth": "((22 - 16) * 18) * 6"
+  },
+  {
+    "numbers": [
+      23,
+      10,
+      13,
+      22
+    ],
+    "target": 195,
+    "ground_truth": "((23 * 10) - 13) - 22"
+  },
+  {
+    "numbers": [
+      17,
+      15,
+      4,
+      8
+    ],
+    "target": 28,
+    "ground_truth": "((17 + 15) + 4) - 8"
+  },
+  {
+    "numbers": [
+      1,
+      19,
+      18,
+      8
+    ],
+    "target": 45,
+    "ground_truth": "((1 * 19) + 18) + 8"
+  },
+  {
+    "numbers": [
+      3,
+      23,
+      21,
+      2
+    ],
+    "target": 49,
+    "ground_truth": "((3 + 23) + 21) + 2"
+  },
+  {
+    "numbers": [
+      11,
+      3,
+      17,
+      8
+    ],
+    "target": 128,
+    "ground_truth": "((11 - 3) * 17) - 8"
+  },
+  {
+    "numbers": [
+      7,
+      18,
+      5,
+      24
+    ],
+    "target": 606,
+    "ground_truth": "((7 * 18) * 5) - 24"
+  },
+  {
+    "numbers": [
+      8,
+      16,
+      14,
+      7
+    ],
+    "target": 266,
+    "ground_truth": "((8 + 16) + 14) * 7"
+  },
+  {
+    "numbers": [
+      14,
+      12,
+      14,
+      14
+    ],
+    "target": 42,
+    "ground_truth": "((14 - 12) * 14) + 14"
+  },
+  {
+    "numbers": [
+      22,
+      21,
+      21,
+      4
+    ],
+    "target": 88,
+    "ground_truth": "((22 + 21) - 21) * 4"
+  },
+  {
+    "numbers": [
+      11,
+      4,
+      8,
+      7
+    ],
+    "target": 113,
+    "ground_truth": "((11 + 4) * 8) - 7"
+  },
+  {
+    "numbers": [
+      5,
+      14,
+      6,
+      9
+    ],
+    "target": 6,
+    "ground_truth": "((5 - 14) + 6) + 9"
+  },
+  {
+    "numbers": [
+      22,
+      23,
+      16,
+      5
+    ],
+    "target": 34,
+    "ground_truth": "((22 + 23) - 16) + 5"
+  },
+  {
+    "numbers": [
+      2,
+      19,
+      24,
+      18
+    ],
+    "target": 486,
+    "ground_truth": "((2 + 19) * 24) - 18"
+  },
+  {
+    "numbers": [
+      2,
+      2,
+      19,
+      16
+    ],
+    "target": 92,
+    "ground_truth": "((2 * 2) * 19) + 16"
+  },
+  {
+    "numbers": [
+      2,
+      17,
+      3,
+      6
+    ],
+    "target": 63,
+    "ground_truth": "((2 + 17) * 3) + 6"
+  },
+  {
+    "numbers": [
+      22,
+      8,
+      13,
+      4
+    ],
+    "target": 756,
+    "ground_truth": "((22 * 8) + 13) * 4"
+  },
+  {
+    "numbers": [
+      10,
+      15,
+      11,
+      25
+    ],
+    "target": 11,
+    "ground_truth": "((10 + 15) + 11) - 25"
+  },
+  {
+    "numbers": [
+      17,
+      1,
+      22,
+      18
+    ],
+    "target": 370,
+    "ground_truth": "((17 - 1) * 22) + 18"
+  },
+  {
+    "numbers": [
+      5,
+      9,
+      4,
+      4
+    ],
+    "target": 184,
+    "ground_truth": "((5 * 9) * 4) + 4"
+  },
+  {
+    "numbers": [
+      9,
+      10,
+      20,
+      7
+    ],
+    "target": 77,
+    "ground_truth": "((9 * 10) - 20) + 7"
+  },
+  {
+    "numbers": [
+      22,
+      21,
+      9,
+      17
+    ],
+    "target": 9,
+    "ground_truth": "((22 - 21) - 9) + 17"
+  },
+  {
+    "numbers": [
+      3,
+      21,
+      14,
+      9
+    ],
+    "target": 29,
+    "ground_truth": "((3 + 21) + 14) - 9"
+  },
+  {
+    "numbers": [
+      25,
+      5,
+      21,
+      9
+    ],
+    "target": 621,
+    "ground_truth": "((25 + 5) * 21) - 9"
+  },
+  {
+    "numbers": [
+      18,
+      23,
+      14,
+      18
+    ],
+    "target": 73,
+    "ground_truth": "((18 + 23) + 14) + 18"
+  },
+  {
+    "numbers": [
+      23,
+      5,
+      18,
+      2
+    ],
+    "target": 648,
+    "ground_truth": "((23 - 5) * 18) * 2"
+  },
+  {
+    "numbers": [
+      12,
+      7,
+      22,
+      8
+    ],
+    "target": 98,
+    "ground_truth": "((12 * 7) + 22) - 8"
+  },
+  {
+    "numbers": [
+      25,
+      18,
+      14,
+      20
+    ],
+    "target": 484,
+    "ground_truth": "((25 * 18) + 14) + 20"
+  },
+  {
+    "numbers": [
+      6,
+      6,
+      14,
+      1
+    ],
+    "target": 167,
+    "ground_truth": "((6 + 6) * 14) - 1"
+  },
+  {
+    "numbers": [
+      14,
+      22,
+      24,
+      8
+    ],
+    "target": 128,
+    "ground_truth": "((14 - 22) + 24) * 8"
+  },
+  {
+    "numbers": [
+      4,
+      13,
+      2,
+      16
+    ],
+    "target": 3,
+    "ground_truth": "((4 + 13) + 2) - 16"
+  },
+  {
+    "numbers": [
+      12,
+      10,
+      8,
+      8
+    ],
+    "target": 184,
+    "ground_truth": "((12 + 10) * 8) + 8"
+  },
+  {
+    "numbers": [
+      17,
+      13,
+      22,
+      18
+    ],
+    "target": 44,
+    "ground_truth": "((17 - 13) + 22) + 18"
+  },
+  {
+    "numbers": [
+      9,
+      6,
+      19,
+      9
+    ],
+    "target": 306,
+    "ground_truth": "((9 + 6) + 19) * 9"
+  },
+  {
+    "numbers": [
+      14,
+      12,
+      24,
+      11
+    ],
+    "target": 528,
+    "ground_truth": "((14 - 12) * 24) * 11"
+  },
+  {
+    "numbers": [
+      4,
+      13,
+      19,
+      7
+    ],
+    "target": 70,
+    "ground_truth": "((4 - 13) + 19) * 7"
+  },
+  {
+    "numbers": [
+      24,
+      22,
+      7,
+      12
+    ],
+    "target": 108,
+    "ground_truth": "((24 - 22) + 7) * 12"
+  },
+  {
+    "numbers": [
+      11,
+      20,
+      11,
+      22
+    ],
+    "target": 319,
+    "ground_truth": "((11 + 20) * 11) - 22"
+  },
+  {
+    "numbers": [
+      22,
+      24,
+      6,
+      20
+    ],
+    "target": 502,
+    "ground_truth": "((22 * 24) - 6) - 20"
+  },
+  {
+    "numbers": [
+      18,
+      1,
+      10,
+      10
+    ],
+    "target": 90,
+    "ground_truth": "((18 + 1) - 10) * 10"
+  },
+  {
+    "numbers": [
+      7,
+      17,
+      16,
+      24
+    ],
+    "target": 408,
+    "ground_truth": "((7 + 17) * 16) + 24"
+  },
+  {
+    "numbers": [
+      10,
+      17,
+      22,
+      21
+    ],
+    "target": 169,
+    "ground_truth": "((10 * 17) - 22) + 21"
+  },
+  {
+    "numbers": [
+      25,
+      8,
+      22,
+      10
+    ],
+    "target": 65,
+    "ground_truth": "((25 + 8) + 22) + 10"
+  },
+  {
+    "numbers": [
+      25,
+      25,
+      4,
+      25
+    ],
+    "target": 29,
+    "ground_truth": "((25 - 25) + 4) + 25"
+  },
+  {
+    "numbers": [
+      23,
+      17,
+      15,
+      2
+    ],
+    "target": 408,
+    "ground_truth": "((23 * 17) + 15) + 2"
+  },
+  {
+    "numbers": [
+      8,
+      9,
+      15,
+      3
+    ],
+    "target": 60,
+    "ground_truth": "((8 * 9) - 15) + 3"
+  },
+  {
+    "numbers": [
+      9,
+      11,
+      11,
+      18
+    ],
+    "target": 49,
+    "ground_truth": "((9 + 11) + 11) + 18"
+  },
+  {
+    "numbers": [
+      8,
+      13,
+      23,
+      5
+    ],
+    "target": 132,
+    "ground_truth": "((8 * 13) + 23) + 5"
+  },
+  {
+    "numbers": [
+      14,
+      14,
+      11,
+      18
+    ],
+    "target": 7,
+    "ground_truth": "((14 - 14) - 11) + 18"
+  },
+  {
+    "numbers": [
+      25,
+      19,
+      13,
+      16
+    ],
+    "target": 15,
+    "ground_truth": "((25 + 19) - 13) - 16"
+  },
+  {
+    "numbers": [
+      1,
+      13,
+      11,
+      22
+    ],
+    "target": 44,
+    "ground_truth": "((1 * 13) - 11) * 22"
+  },
+  {
+    "numbers": [
+      6,
+      15,
+      5,
+      20
+    ],
+    "target": 75,
+    "ground_truth": "((6 * 15) + 5) - 20"
+  },
+  {
+    "numbers": [
+      19,
+      19,
+      22,
+      1
+    ],
+    "target": 835,
+    "ground_truth": "((19 + 19) * 22) - 1"
+  },
+  {
+    "numbers": [
+      9,
+      3,
+      16,
+      1
+    ],
+    "target": 433,
+    "ground_truth": "((9 * 3) * 16) + 1"
+  },
+  {
+    "numbers": [
+      12,
+      8,
+      21,
+      3
+    ],
+    "target": 120,
+    "ground_truth": "((12 * 8) + 21) + 3"
+  },
+  {
+    "numbers": [
+      8,
+      7,
+      1,
+      20
+    ],
+    "target": 36,
+    "ground_truth": "((8 + 7) + 1) + 20"
+  },
+  {
+    "numbers": [
+      16,
+      22,
+      4,
+      19
+    ],
+    "target": 646,
+    "ground_truth": "((16 + 22) - 4) * 19"
+  },
+  {
+    "numbers": [
+      23,
+      4,
+      25,
+      6
+    ],
+    "target": 264,
+    "ground_truth": "((23 - 4) + 25) * 6"
+  },
+  {
+    "numbers": [
+      7,
+      3,
+      19,
+      23
+    ],
+    "target": 63,
+    "ground_truth": "((7 * 3) + 19) + 23"
+  },
+  {
+    "numbers": [
+      2,
+      12,
+      18,
+      14
+    ],
+    "target": 20,
+    "ground_truth": "((2 * 12) - 18) + 14"
+  },
+  {
+    "numbers": [
+      14,
+      12,
+      21,
+      15
+    ],
+    "target": 174,
+    "ground_truth": "((14 * 12) + 21) - 15"
+  },
+  {
+    "numbers": [
+      19,
+      20,
+      22,
+      13
+    ],
+    "target": 8,
+    "ground_truth": "((19 - 20) + 22) - 13"
+  },
+  {
+    "numbers": [
+      15,
+      1,
+      3,
+      10
+    ],
+    "target": 130,
+    "ground_truth": "((15 + 1) - 3) * 10"
+  },
+  {
+    "numbers": [
+      17,
+      12,
+      14,
+      24
+    ],
+    "target": 166,
+    "ground_truth": "((17 * 12) - 14) - 24"
+  },
+  {
+    "numbers": [
+      23,
+      15,
+      9,
+      10
+    ],
+    "target": 27,
+    "ground_truth": "((23 - 15) + 9) + 10"
+  },
+  {
+    "numbers": [
+      19,
+      25,
+      17,
+      20
+    ],
+    "target": 31,
+    "ground_truth": "((19 - 25) + 17) + 20"
+  },
+  {
+    "numbers": [
+      10,
+      8,
+      12,
+      6
+    ],
+    "target": 84,
+    "ground_truth": "((10 - 8) + 12) * 6"
+  },
+  {
+    "numbers": [
+      18,
+      5,
+      9,
+      2
+    ],
+    "target": 205,
+    "ground_truth": "((18 + 5) * 9) - 2"
+  },
+  {
+    "numbers": [
+      23,
+      5,
+      21,
+      25
+    ],
+    "target": 64,
+    "ground_truth": "((23 - 5) + 21) + 25"
+  },
+  {
+    "numbers": [
+      19,
+      10,
+      16,
+      16
+    ],
+    "target": 9,
+    "ground_truth": "((19 - 10) - 16) + 16"
+  },
+  {
+    "numbers": [
+      3,
+      19,
+      21,
+      22
+    ],
+    "target": 65,
+    "ground_truth": "((3 + 19) + 21) + 22"
+  },
+  {
+    "numbers": [
+      19,
+      10,
+      3,
+      8
+    ],
+    "target": 79,
+    "ground_truth": "((19 + 10) * 3) - 8"
+  },
+  {
+    "numbers": [
+      20,
+      20,
+      20,
+      8
+    ],
+    "target": 372,
+    "ground_truth": "((20 * 20) - 20) - 8"
+  },
+  {
+    "numbers": [
+      2,
+      20,
+      24,
+      4
+    ],
+    "target": 532,
+    "ground_truth": "((2 + 20) * 24) + 4"
+  },
+  {
+    "numbers": [
+      9,
+      22,
+      3,
+      6
+    ],
+    "target": 204,
+    "ground_truth": "((9 + 22) + 3) * 6"
+  },
+  {
+    "numbers": [
+      16,
+      10,
+      2,
+      8
+    ],
+    "target": 4,
+    "ground_truth": "((16 - 10) * 2) - 8"
+  },
+  {
+    "numbers": [
+      23,
+      15,
+      3,
+      22
+    ],
+    "target": 770,
+    "ground_truth": "((23 + 15) - 3) * 22"
+  },
+  {
+    "numbers": [
+      19,
+      22,
+      7,
+      14
+    ],
+    "target": 301,
+    "ground_truth": "((19 + 22) * 7) + 14"
+  },
+  {
+    "numbers": [
+      21,
+      5,
+      9,
+      5
+    ],
+    "target": 40,
+    "ground_truth": "((21 + 5) + 9) + 5"
+  },
+  {
+    "numbers": [
+      18,
+      16,
+      15,
+      3
+    ],
+    "target": 300,
+    "ground_truth": "((18 * 16) + 15) - 3"
+  },
+  {
+    "numbers": [
+      24,
+      11,
+      20,
+      9
+    ],
+    "target": 64,
+    "ground_truth": "((24 + 11) + 20) + 9"
+  },
+  {
+    "numbers": [
+      22,
+      19,
+      19,
+      1
+    ],
+    "target": 399,
+    "ground_truth": "((22 * 19) - 19) * 1"
+  },
+  {
+    "numbers": [
+      15,
+      9,
+      6,
+      19
+    ],
+    "target": 17,
+    "ground_truth": "((15 - 9) * 6) - 19"
+  },
+  {
+    "numbers": [
+      22,
+      13,
+      25,
+      18
+    ],
+    "target": 28,
+    "ground_truth": "((22 + 13) - 25) + 18"
+  },
+  {
+    "numbers": [
+      11,
+      9,
+      11,
+      4
+    ],
+    "target": 26,
+    "ground_truth": "((11 - 9) * 11) + 4"
+  },
+  {
+    "numbers": [
+      22,
+      18,
+      15,
+      14
+    ],
+    "target": 770,
+    "ground_truth": "((22 + 18) + 15) * 14"
+  },
+  {
+    "numbers": [
+      12,
+      20,
+      25,
+      16
+    ],
+    "target": 231,
+    "ground_truth": "((12 * 20) - 25) + 16"
+  },
+  {
+    "numbers": [
+      6,
+      10,
+      18,
+      1
+    ],
+    "target": 43,
+    "ground_truth": "((6 * 10) - 18) + 1"
+  },
+  {
+    "numbers": [
+      8,
+      4,
+      15,
+      4
+    ],
+    "target": 43,
+    "ground_truth": "((8 * 4) + 15) - 4"
+  },
+  {
+    "numbers": [
+      16,
+      8,
+      15,
+      18
+    ],
+    "target": 27,
+    "ground_truth": "((16 + 8) - 15) + 18"
+  },
+  {
+    "numbers": [
+      20,
+      17,
+      24,
+      5
+    ],
+    "target": 8,
+    "ground_truth": "((20 + 17) - 24) - 5"
+  },
+  {
+    "numbers": [
+      19,
+      19,
+      22,
+      16
+    ],
+    "target": 256,
+    "ground_truth": "((19 + 19) - 22) * 16"
+  },
+  {
+    "numbers": [
+      16,
+      12,
+      11,
+      18
+    ],
+    "target": 163,
+    "ground_truth": "((16 * 12) - 11) - 18"
+  },
+  {
+    "numbers": [
+      11,
+      7,
+      23,
+      8
+    ],
+    "target": 62,
+    "ground_truth": "((11 * 7) - 23) + 8"
+  },
+  {
+    "numbers": [
+      13,
+      13,
+      22,
+      21
+    ],
+    "target": 25,
+    "ground_truth": "((13 + 13) - 22) + 21"
+  },
+  {
+    "numbers": [
+      5,
+      17,
+      19,
+      11
+    ],
+    "target": 14,
+    "ground_truth": "((5 + 17) - 19) + 11"
+  },
+  {
+    "numbers": [
+      17,
+      15,
+      1,
+      24
+    ],
+    "target": 744,
+    "ground_truth": "((17 + 15) - 1) * 24"
+  },
+  {
+    "numbers": [
+      5,
+      3,
+      16,
+      9
+    ],
+    "target": 288,
+    "ground_truth": "((5 - 3) * 16) * 9"
+  },
+  {
+    "numbers": [
+      13,
+      21,
+      3,
+      11
+    ],
+    "target": 808,
+    "ground_truth": "((13 * 21) * 3) - 11"
+  },
+  {
+    "numbers": [
+      20,
+      3,
+      8,
+      21
+    ],
+    "target": 73,
+    "ground_truth": "((20 * 3) - 8) + 21"
+  },
+  {
+    "numbers": [
+      15,
+      6,
+      23,
+      10
+    ],
+    "target": 34,
+    "ground_truth": "((15 + 6) + 23) - 10"
+  },
+  {
+    "numbers": [
+      2,
+      10,
+      12,
+      12
+    ],
+    "target": 16,
+    "ground_truth": "((2 - 10) + 12) + 12"
+  },
+  {
+    "numbers": [
+      17,
+      14,
+      19,
+      22
+    ],
+    "target": 72,
+    "ground_truth": "((17 + 14) + 19) + 22"
+  },
+  {
+    "numbers": [
+      3,
+      20,
+      13,
+      20
+    ],
+    "target": 53,
+    "ground_truth": "((3 * 20) + 13) - 20"
+  },
+  {
+    "numbers": [
+      19,
+      5,
+      8,
+      15
+    ],
+    "target": 72,
+    "ground_truth": "((19 * 5) - 8) - 15"
+  },
+  {
+    "numbers": [
+      6,
+      3,
+      15,
+      12
+    ],
+    "target": 36,
+    "ground_truth": "((6 * 3) - 15) * 12"
+  },
+  {
+    "numbers": [
+      16,
+      4,
+      8,
+      13
+    ],
+    "target": 728,
+    "ground_truth": "((16 * 4) - 8) * 13"
+  },
+  {
+    "numbers": [
+      10,
+      23,
+      10,
+      1
+    ],
+    "target": 219,
+    "ground_truth": "((10 * 23) - 10) - 1"
+  },
+  {
+    "numbers": [
+      24,
+      16,
+      10,
+      25
+    ],
+    "target": 375,
+    "ground_truth": "((24 + 16) * 10) - 25"
+  },
+  {
+    "numbers": [
+      21,
+      2,
+      10,
+      15
+    ],
+    "target": 215,
+    "ground_truth": "((21 + 2) * 10) - 15"
+  },
+  {
+    "numbers": [
+      24,
+      5,
+      3,
+      10
+    ],
+    "target": 47,
+    "ground_truth": "((24 - 5) * 3) - 10"
+  },
+  {
+    "numbers": [
+      9,
+      6,
+      9,
+      16
+    ],
+    "target": 11,
+    "ground_truth": "((9 - 6) * 9) - 16"
+  },
+  {
+    "numbers": [
+      4,
+      15,
+      3,
+      5
+    ],
+    "target": 285,
+    "ground_truth": "((4 + 15) * 3) * 5"
+  },
+  {
+    "numbers": [
+      22,
+      13,
+      18,
+      12
+    ],
+    "target": 29,
+    "ground_truth": "((22 + 13) - 18) + 12"
+  },
+  {
+    "numbers": [
+      22,
+      9,
+      19,
+      13
+    ],
+    "target": 192,
+    "ground_truth": "((22 * 9) - 19) + 13"
+  },
+  {
+    "numbers": [
+      20,
+      8,
+      21,
+      3
+    ],
+    "target": 417,
+    "ground_truth": "((20 * 8) - 21) * 3"
+  },
+  {
+    "numbers": [
+      10,
+      21,
+      14,
+      4
+    ],
+    "target": 49,
+    "ground_truth": "((10 + 21) + 14) + 4"
+  },
+  {
+    "numbers": [
+      10,
+      16,
+      4,
+      4
+    ],
+    "target": 108,
+    "ground_truth": "((10 + 16) * 4) + 4"
+  },
+  {
+    "numbers": [
+      14,
+      19,
+      24,
+      24
+    ],
+    "target": 216,
+    "ground_truth": "((14 + 19) - 24) * 24"
+  },
+  {
+    "numbers": [
+      4,
+      16,
+      20,
+      14
+    ],
+    "target": 112,
+    "ground_truth": "((4 - 16) + 20) * 14"
+  },
+  {
+    "numbers": [
+      12,
+      7,
+      15,
+      15
+    ],
+    "target": 19,
+    "ground_truth": "((12 + 7) - 15) + 15"
+  },
+  {
+    "numbers": [
+      22,
+      12,
+      18,
+      21
+    ],
+    "target": 7,
+    "ground_truth": "((22 - 12) + 18) - 21"
+  },
+  {
+    "numbers": [
+      9,
+      7,
+      4,
+      15
+    ],
+    "target": 79,
+    "ground_truth": "((9 + 7) * 4) + 15"
+  },
+  {
+    "numbers": [
+      21,
+      21,
+      20,
+      1
+    ],
+    "target": 23,
+    "ground_truth": "((21 + 21) - 20) + 1"
+  },
+  {
+    "numbers": [
+      5,
+      19,
+      7,
+      3
+    ],
+    "target": 306,
+    "ground_truth": "((5 * 19) + 7) * 3"
+  },
+  {
+    "numbers": [
+      7,
+      8,
+      11,
+      25
+    ],
+    "target": 190,
+    "ground_truth": "((7 + 8) * 11) + 25"
+  },
+  {
+    "numbers": [
+      9,
+      5,
+      5,
+      18
+    ],
+    "target": 27,
+    "ground_truth": "((9 - 5) + 5) + 18"
+  },
+  {
+    "numbers": [
+      22,
+      1,
+      5,
+      1
+    ],
+    "target": 26,
+    "ground_truth": "((22 - 1) + 5) * 1"
+  },
+  {
+    "numbers": [
+      11,
+      1,
+      6,
+      9
+    ],
+    "target": 162,
+    "ground_truth": "((11 + 1) + 6) * 9"
+  },
+  {
+    "numbers": [
+      14,
+      17,
+      4,
+      24
+    ],
+    "target": 3,
+    "ground_truth": "((14 + 17) - 4) - 24"
+  },
+  {
+    "numbers": [
+      25,
+      12,
+      17,
+      19
+    ],
+    "target": 380,
+    "ground_truth": "((25 + 12) - 17) * 19"
+  },
+  {
+    "numbers": [
+      8,
+      20,
+      2,
+      24
+    ],
+    "target": 296,
+    "ground_truth": "((8 * 20) * 2) - 24"
+  },
+  {
+    "numbers": [
+      22,
+      4,
+      16,
+      23
+    ],
+    "target": 57,
+    "ground_truth": "((22 - 4) + 16) + 23"
+  },
+  {
+    "numbers": [
+      11,
+      20,
+      5,
+      3
+    ],
+    "target": 78,
+    "ground_truth": "((11 + 20) - 5) * 3"
+  },
+  {
+    "numbers": [
+      17,
+      10,
+      15,
+      17
+    ],
+    "target": 172,
+    "ground_truth": "((17 * 10) - 15) + 17"
+  },
+  {
+    "numbers": [
+      9,
+      12,
+      5,
+      22
+    ],
+    "target": 24,
+    "ground_truth": "((9 - 12) + 5) + 22"
+  },
+  {
+    "numbers": [
+      3,
+      3,
+      14,
+      4
+    ],
+    "target": 122,
+    "ground_truth": "((3 * 3) * 14) - 4"
+  },
+  {
+    "numbers": [
+      5,
+      18,
+      2,
+      19
+    ],
+    "target": 161,
+    "ground_truth": "((5 * 18) * 2) - 19"
+  },
+  {
+    "numbers": [
+      22,
+      4,
+      14,
+      12
+    ],
+    "target": 888,
+    "ground_truth": "((22 * 4) - 14) * 12"
+  },
+  {
+    "numbers": [
+      2,
+      10,
+      20,
+      10
+    ],
+    "target": 120,
+    "ground_truth": "((2 - 10) + 20) * 10"
+  },
+  {
+    "numbers": [
+      17,
+      7,
+      5,
+      22
+    ],
+    "target": 37,
+    "ground_truth": "((17 - 7) + 5) + 22"
+  },
+  {
+    "numbers": [
+      18,
+      1,
+      20,
+      22
+    ],
+    "target": 20,
+    "ground_truth": "((18 * 1) - 20) + 22"
+  },
+  {
+    "numbers": [
+      1,
+      6,
+      5,
+      19
+    ],
+    "target": 20,
+    "ground_truth": "((1 * 6) - 5) + 19"
+  },
+  {
+    "numbers": [
+      5,
+      24,
+      21,
+      1
+    ],
+    "target": 609,
+    "ground_truth": "((5 + 24) * 21) * 1"
+  },
+  {
+    "numbers": [
+      2,
+      5,
+      6,
+      25
+    ],
+    "target": 400,
+    "ground_truth": "((2 * 5) + 6) * 25"
+  },
+  {
+    "numbers": [
+      15,
+      14,
+      9,
+      7
+    ],
+    "target": 212,
+    "ground_truth": "((15 * 14) + 9) - 7"
+  },
+  {
+    "numbers": [
+      14,
+      4,
+      10,
+      22
+    ],
+    "target": 538,
+    "ground_truth": "((14 * 4) * 10) - 22"
+  },
+  {
+    "numbers": [
+      17,
+      22,
+      10,
+      2
+    ],
+    "target": 58,
+    "ground_truth": "((17 + 22) - 10) * 2"
+  },
+  {
+    "numbers": [
+      6,
+      5,
+      13,
+      18
+    ],
+    "target": 774,
+    "ground_truth": "((6 * 5) + 13) * 18"
+  },
+  {
+    "numbers": [
+      14,
+      1,
+      15,
+      3
+    ],
+    "target": 192,
+    "ground_truth": "((14 - 1) * 15) - 3"
+  },
+  {
+    "numbers": [
+      19,
+      13,
+      23,
+      21
+    ],
+    "target": 4,
+    "ground_truth": "((19 - 13) - 23) + 21"
+  },
+  {
+    "numbers": [
+      13,
+      1,
+      11,
+      6
+    ],
+    "target": 12,
+    "ground_truth": "((13 * 1) - 11) * 6"
+  },
+  {
+    "numbers": [
+      12,
+      3,
+      14,
+      4
+    ],
+    "target": 4,
+    "ground_truth": "((12 + 3) - 14) * 4"
+  },
+  {
+    "numbers": [
+      21,
+      5,
+      8,
+      4
+    ],
+    "target": 22,
+    "ground_truth": "((21 + 5) - 8) + 4"
+  },
+  {
+    "numbers": [
+      6,
+      20,
+      5,
+      25
+    ],
+    "target": 150,
+    "ground_truth": "((6 * 20) + 5) + 25"
+  },
+  {
+    "numbers": [
+      10,
+      9,
+      19,
+      2
+    ],
+    "target": 21,
+    "ground_truth": "((10 - 9) * 19) + 2"
+  },
+  {
+    "numbers": [
+      10,
+      15,
+      15,
+      2
+    ],
+    "target": 8,
+    "ground_truth": "((10 + 15) - 15) - 2"
+  },
+  {
+    "numbers": [
+      3,
+      21,
+      3,
+      20
+    ],
+    "target": 169,
+    "ground_truth": "((3 * 21) * 3) - 20"
+  },
+  {
+    "numbers": [
+      15,
+      19,
+      18,
+      24
+    ],
+    "target": 384,
+    "ground_truth": "((15 + 19) - 18) * 24"
+  },
+  {
+    "numbers": [
+      21,
+      7,
+      11,
+      20
+    ],
+    "target": 174,
+    "ground_truth": "((21 - 7) * 11) + 20"
+  },
+  {
+    "numbers": [
+      2,
+      15,
+      4,
+      11
+    ],
+    "target": 374,
+    "ground_truth": "((2 * 15) + 4) * 11"
+  },
+  {
+    "numbers": [
+      21,
+      6,
+      2,
+      8
+    ],
+    "target": 116,
+    "ground_truth": "((21 * 6) - 2) - 8"
+  },
+  {
+    "numbers": [
+      21,
+      21,
+      11,
+      3
+    ],
+    "target": 33,
+    "ground_truth": "((21 - 21) + 11) * 3"
+  },
+  {
+    "numbers": [
+      5,
+      11,
+      3,
+      19
+    ],
+    "target": 39,
+    "ground_truth": "((5 * 11) + 3) - 19"
+  },
+  {
+    "numbers": [
+      10,
+      21,
+      23,
+      22
+    ],
+    "target": 264,
+    "ground_truth": "((10 - 21) + 23) * 22"
+  },
+  {
+    "numbers": [
+      23,
+      3,
+      10,
+      18
+    ],
+    "target": 182,
+    "ground_truth": "((23 - 3) * 10) - 18"
+  },
+  {
+    "numbers": [
+      10,
+      6,
+      7,
+      11
+    ],
+    "target": 22,
+    "ground_truth": "((10 - 6) + 7) + 11"
+  },
+  {
+    "numbers": [
+      5,
+      5,
+      3,
+      10
+    ],
+    "target": 300,
+    "ground_truth": "((5 + 5) * 3) * 10"
+  },
+  {
+    "numbers": [
+      24,
+      17,
+      2,
+      22
+    ],
+    "target": 36,
+    "ground_truth": "((24 - 17) * 2) + 22"
+  },
+  {
+    "numbers": [
+      20,
+      13,
+      5,
+      6
+    ],
+    "target": 990,
+    "ground_truth": "((20 + 13) * 5) * 6"
+  },
+  {
+    "numbers": [
+      24,
+      8,
+      15,
+      20
+    ],
+    "target": 220,
+    "ground_truth": "((24 - 8) * 15) - 20"
+  },
+  {
+    "numbers": [
+      17,
+      14,
+      6,
+      7
+    ],
+    "target": 237,
+    "ground_truth": "((17 * 14) + 6) - 7"
+  },
+  {
+    "numbers": [
+      2,
+      21,
+      16,
+      12
+    ],
+    "target": 696,
+    "ground_truth": "((2 * 21) + 16) * 12"
+  },
+  {
+    "numbers": [
+      17,
+      4,
+      10,
+      3
+    ],
+    "target": 8,
+    "ground_truth": "((17 + 4) - 10) - 3"
+  },
+  {
+    "numbers": [
+      17,
+      5,
+      14,
+      3
+    ],
+    "target": 5,
+    "ground_truth": "((17 + 5) - 14) - 3"
+  },
+  {
+    "numbers": [
+      1,
+      14,
+      2,
+      13
+    ],
+    "target": 25,
+    "ground_truth": "((1 * 14) - 2) + 13"
+  },
+  {
+    "numbers": [
+      13,
+      3,
+      12,
+      8
+    ],
+    "target": 12,
+    "ground_truth": "((13 + 3) - 12) + 8"
+  },
+  {
+    "numbers": [
+      23,
+      21,
+      11,
+      5
+    ],
+    "target": 50,
+    "ground_truth": "((23 + 21) + 11) - 5"
+  },
+  {
+    "numbers": [
+      16,
+      23,
+      5,
+      25
+    ],
+    "target": 338,
+    "ground_truth": "((16 * 23) - 5) - 25"
+  },
+  {
+    "numbers": [
+      20,
+      1,
+      3,
+      1
+    ],
+    "target": 23,
+    "ground_truth": "((20 - 1) + 3) + 1"
+  },
+  {
+    "numbers": [
+      8,
+      10,
+      4,
+      2
+    ],
+    "target": 28,
+    "ground_truth": "((8 + 10) - 4) * 2"
+  },
+  {
+    "numbers": [
+      20,
+      15,
+      3,
+      4
+    ],
+    "target": 60,
+    "ground_truth": "((20 - 15) * 3) * 4"
+  },
+  {
+    "numbers": [
+      1,
+      21,
+      17,
+      19
+    ],
+    "target": 393,
+    "ground_truth": "((1 + 21) * 17) + 19"
+  },
+  {
+    "numbers": [
+      14,
+      6,
+      22,
+      22
+    ],
+    "target": 418,
+    "ground_truth": "((14 + 6) * 22) - 22"
+  },
+  {
+    "numbers": [
+      3,
+      17,
+      18,
+      17
+    ],
+    "target": 935,
+    "ground_truth": "((3 * 17) * 18) + 17"
+  },
+  {
+    "numbers": [
+      24,
+      1,
+      12,
+      3
+    ],
+    "target": 105,
+    "ground_truth": "((24 - 1) + 12) * 3"
+  },
+  {
+    "numbers": [
+      5,
+      2,
+      12,
+      18
+    ],
+    "target": 54,
+    "ground_truth": "((5 - 2) * 12) + 18"
+  },
+  {
+    "numbers": [
+      25,
+      22,
+      15,
+      23
+    ],
+    "target": 68,
+    "ground_truth": "((25 - 22) * 15) + 23"
+  },
+  {
+    "numbers": [
+      13,
+      18,
+      16,
+      9
+    ],
+    "target": 505,
+    "ground_truth": "((13 + 18) * 16) + 9"
+  },
+  {
+    "numbers": [
+      10,
+      12,
+      25,
+      2
+    ],
+    "target": 93,
+    "ground_truth": "((10 * 12) - 25) - 2"
+  },
+  {
+    "numbers": [
+      4,
+      12,
+      14,
+      13
+    ],
+    "target": 21,
+    "ground_truth": "((4 * 12) - 14) - 13"
+  },
+  {
+    "numbers": [
+      6,
+      18,
+      10,
+      11
+    ],
+    "target": 23,
+    "ground_truth": "((6 + 18) + 10) - 11"
+  },
+  {
+    "numbers": [
+      12,
+      20,
+      14,
+      9
+    ],
+    "target": 263,
+    "ground_truth": "((12 * 20) + 14) + 9"
+  },
+  {
+    "numbers": [
+      6,
+      1,
+      5,
+      20
+    ],
+    "target": 21,
+    "ground_truth": "((6 * 1) - 5) + 20"
+  },
+  {
+    "numbers": [
+      13,
+      19,
+      2,
+      20
+    ],
+    "target": 44,
+    "ground_truth": "((13 + 19) * 2) - 20"
+  },
+  {
+    "numbers": [
+      12,
+      12,
+      15,
+      25
+    ],
+    "target": 385,
+    "ground_truth": "((12 + 12) * 15) + 25"
+  },
+  {
+    "numbers": [
+      17,
+      12,
+      13,
+      11
+    ],
+    "target": 202,
+    "ground_truth": "((17 * 12) - 13) + 11"
+  },
+  {
+    "numbers": [
+      4,
+      1,
+      24,
+      6
+    ],
+    "target": 66,
+    "ground_truth": "((4 - 1) * 24) - 6"
+  },
+  {
+    "numbers": [
+      18,
+      4,
+      9,
+      25
+    ],
+    "target": 101,
+    "ground_truth": "((18 - 4) * 9) - 25"
+  },
+  {
+    "numbers": [
+      7,
+      20,
+      10,
+      23
+    ],
+    "target": 20,
+    "ground_truth": "((7 - 20) + 10) + 23"
+  },
+  {
+    "numbers": [
+      5,
+      3,
+      15,
+      6
+    ],
+    "target": 6,
+    "ground_truth": "((5 * 3) - 15) + 6"
+  },
+  {
+    "numbers": [
+      21,
+      6,
+      12,
+      17
+    ],
+    "target": 56,
+    "ground_truth": "((21 + 6) + 12) + 17"
+  },
+  {
+    "numbers": [
+      12,
+      15,
+      18,
+      5
+    ],
+    "target": 203,
+    "ground_truth": "((12 * 15) + 18) + 5"
+  },
+  {
+    "numbers": [
+      25,
+      14,
+      19,
+      3
+    ],
+    "target": 60,
+    "ground_truth": "((25 + 14) - 19) * 3"
+  },
+  {
+    "numbers": [
+      3,
+      15,
+      15,
+      22
+    ],
+    "target": 52,
+    "ground_truth": "((3 * 15) - 15) + 22"
+  },
+  {
+    "numbers": [
+      25,
+      18,
+      21,
+      19
+    ],
+    "target": 45,
+    "ground_truth": "((25 + 18) + 21) - 19"
+  },
+  {
+    "numbers": [
+      17,
+      2,
+      4,
+      17
+    ],
+    "target": 32,
+    "ground_truth": "((17 + 2) - 4) + 17"
+  },
+  {
+    "numbers": [
+      3,
+      9,
+      7,
+      21
+    ],
+    "target": 41,
+    "ground_truth": "((3 * 9) - 7) + 21"
+  },
+  {
+    "numbers": [
+      24,
+      20,
+      11,
+      19
+    ],
+    "target": 74,
+    "ground_truth": "((24 + 20) + 11) + 19"
+  },
+  {
+    "numbers": [
+      25,
+      19,
+      14,
+      20
+    ],
+    "target": 469,
+    "ground_truth": "((25 * 19) + 14) - 20"
+  },
+  {
+    "numbers": [
+      21,
+      18,
+      10,
+      21
+    ],
+    "target": 14,
+    "ground_truth": "((21 - 18) - 10) + 21"
+  },
+  {
+    "numbers": [
+      22,
+      13,
+      10,
+      15
+    ],
+    "target": 365,
+    "ground_truth": "((22 + 13) * 10) + 15"
+  },
+  {
+    "numbers": [
+      20,
+      5,
+      11,
+      23
+    ],
+    "target": 142,
+    "ground_truth": "((20 - 5) * 11) - 23"
+  },
+  {
+    "numbers": [
+      8,
+      6,
+      11,
+      19
+    ],
+    "target": 56,
+    "ground_truth": "((8 * 6) - 11) + 19"
+  },
+  {
+    "numbers": [
+      16,
+      1,
+      3,
+      13
+    ],
+    "target": 26,
+    "ground_truth": "((16 * 1) - 3) + 13"
+  },
+  {
+    "numbers": [
+      7,
+      19,
+      12,
+      2
+    ],
+    "target": 12,
+    "ground_truth": "((7 + 19) - 12) - 2"
+  },
+  {
+    "numbers": [
+      4,
+      14,
+      5,
+      9
+    ],
+    "target": 42,
+    "ground_truth": "((4 * 14) - 5) - 9"
+  },
+  {
+    "numbers": [
+      12,
+      2,
+      13,
+      2
+    ],
+    "target": 314,
+    "ground_truth": "((12 * 2) * 13) + 2"
+  },
+  {
+    "numbers": [
+      5,
+      4,
+      13,
+      12
+    ],
+    "target": 1,
+    "ground_truth": "((5 - 4) * 13) - 12"
+  },
+  {
+    "numbers": [
+      17,
+      15,
+      5,
+      20
+    ],
+    "target": 240,
+    "ground_truth": "((17 * 15) + 5) - 20"
+  },
+  {
+    "numbers": [
+      21,
+      24,
+      20,
+      25
+    ],
+    "target": 425,
+    "ground_truth": "((21 - 24) + 20) * 25"
+  },
+  {
+    "numbers": [
+      8,
+      2,
+      19,
+      23
+    ],
+    "target": 52,
+    "ground_truth": "((8 + 2) + 19) + 23"
+  },
+  {
+    "numbers": [
+      15,
+      11,
+      14,
+      5
+    ],
+    "target": 61,
+    "ground_truth": "((15 - 11) * 14) + 5"
+  },
+  {
+    "numbers": [
+      2,
+      23,
+      5,
+      17
+    ],
+    "target": 108,
+    "ground_truth": "((2 + 23) * 5) - 17"
+  },
+  {
+    "numbers": [
+      22,
+      16,
+      17,
+      13
+    ],
+    "target": 10,
+    "ground_truth": "((22 - 16) + 17) - 13"
+  },
+  {
+    "numbers": [
+      21,
+      23,
+      9,
+      20
+    ],
+    "target": 27,
+    "ground_truth": "((21 - 23) + 9) + 20"
+  },
+  {
+    "numbers": [
+      18,
+      13,
+      13,
+      12
+    ],
+    "target": 30,
+    "ground_truth": "((18 + 13) - 13) + 12"
+  },
+  {
+    "numbers": [
+      8,
+      2,
+      4,
+      14
+    ],
+    "target": 10,
+    "ground_truth": "((8 - 2) * 4) - 14"
+  },
+  {
+    "numbers": [
+      4,
+      22,
+      25,
+      5
+    ],
+    "target": 655,
+    "ground_truth": "((4 + 22) * 25) + 5"
+  },
+  {
+    "numbers": [
+      14,
+      21,
+      16,
+      16
+    ],
+    "target": 294,
+    "ground_truth": "((14 * 21) + 16) - 16"
+  },
+  {
+    "numbers": [
+      11,
+      10,
+      21,
+      2
+    ],
+    "target": 882,
+    "ground_truth": "((11 + 10) * 21) * 2"
+  },
+  {
+    "numbers": [
+      8,
+      18,
+      24,
+      24
+    ],
+    "target": 26,
+    "ground_truth": "((8 + 18) + 24) - 24"
+  },
+  {
+    "numbers": [
+      6,
+      2,
+      13,
+      16
+    ],
+    "target": 88,
+    "ground_truth": "((6 + 2) * 13) - 16"
+  },
+  {
+    "numbers": [
+      10,
+      15,
+      21,
+      18
+    ],
+    "target": 147,
+    "ground_truth": "((10 * 15) - 21) + 18"
+  },
+  {
+    "numbers": [
+      17,
+      15,
+      9,
+      7
+    ],
+    "target": 30,
+    "ground_truth": "((17 + 15) - 9) + 7"
+  },
+  {
+    "numbers": [
+      24,
+      15,
+      21,
+      9
+    ],
+    "target": 390,
+    "ground_truth": "((24 * 15) + 21) + 9"
+  },
+  {
+    "numbers": [
+      24,
+      11,
+      10,
+      19
+    ],
+    "target": 293,
+    "ground_truth": "((24 * 11) + 10) + 19"
+  },
+  {
+    "numbers": [
+      20,
+      21,
+      13,
+      14
+    ],
+    "target": 421,
+    "ground_truth": "((20 * 21) - 13) + 14"
+  },
+  {
+    "numbers": [
+      13,
+      22,
+      4,
+      6
+    ],
+    "target": 25,
+    "ground_truth": "((13 + 22) - 4) - 6"
+  },
+  {
+    "numbers": [
+      11,
+      10,
+      19,
+      24
+    ],
+    "target": 105,
+    "ground_truth": "((11 * 10) + 19) - 24"
+  },
+  {
+    "numbers": [
+      21,
+      12,
+      23,
+      8
+    ],
+    "target": 767,
+    "ground_truth": "((21 + 12) * 23) + 8"
+  },
+  {
+    "numbers": [
+      25,
+      10,
+      23,
+      4
+    ],
+    "target": 223,
+    "ground_truth": "((25 * 10) - 23) - 4"
+  },
+  {
+    "numbers": [
+      20,
+      8,
+      8,
+      5
+    ],
+    "target": 15,
+    "ground_truth": "((20 - 8) + 8) - 5"
+  },
+  {
+    "numbers": [
+      3,
+      17,
+      15,
+      17
+    ],
+    "target": 53,
+    "ground_truth": "((3 * 17) - 15) + 17"
+  },
+  {
+    "numbers": [
+      18,
+      5,
+      6,
+      11
+    ],
+    "target": 95,
+    "ground_truth": "((18 * 5) - 6) + 11"
+  },
+  {
+    "numbers": [
+      22,
+      7,
+      23,
+      19
+    ],
+    "target": 722,
+    "ground_truth": "((22 - 7) + 23) * 19"
+  },
+  {
+    "numbers": [
+      15,
+      2,
+      15,
+      5
+    ],
+    "target": 10,
+    "ground_truth": "((15 * 2) - 15) - 5"
+  },
+  {
+    "numbers": [
+      19,
+      2,
+      18,
+      15
+    ],
+    "target": 300,
+    "ground_truth": "((19 * 2) - 18) * 15"
+  },
+  {
+    "numbers": [
+      1,
+      13,
+      9,
+      1
+    ],
+    "target": 22,
+    "ground_truth": "((1 * 13) + 9) * 1"
+  },
+  {
+    "numbers": [
+      3,
+      2,
+      14,
+      12
+    ],
+    "target": 240,
+    "ground_truth": "((3 * 2) + 14) * 12"
+  },
+  {
+    "numbers": [
+      12,
+      13,
+      15,
+      13
+    ],
+    "target": 182,
+    "ground_truth": "((12 - 13) + 15) * 13"
+  },
+  {
+    "numbers": [
+      22,
+      18,
+      5,
+      21
+    ],
+    "target": 30,
+    "ground_truth": "((22 - 18) + 5) + 21"
+  },
+  {
+    "numbers": [
+      18,
+      13,
+      17,
+      5
+    ],
+    "target": 256,
+    "ground_truth": "((18 * 13) + 17) + 5"
+  },
+  {
+    "numbers": [
+      14,
+      18,
+      13,
+      8
+    ],
+    "target": 11,
+    "ground_truth": "((14 + 18) - 13) - 8"
+  },
+  {
+    "numbers": [
+      5,
+      9,
+      7,
+      24
+    ],
+    "target": 504,
+    "ground_truth": "((5 + 9) + 7) * 24"
+  },
+  {
+    "numbers": [
+      14,
+      20,
+      25,
+      1
+    ],
+    "target": 60,
+    "ground_truth": "((14 + 20) + 25) + 1"
+  },
+  {
+    "numbers": [
+      10,
+      8,
+      24,
+      19
+    ],
+    "target": 912,
+    "ground_truth": "((10 - 8) * 24) * 19"
+  },
+  {
+    "numbers": [
+      25,
+      22,
+      11,
+      8
+    ],
+    "target": 112,
+    "ground_truth": "((25 - 22) + 11) * 8"
+  },
+  {
+    "numbers": [
+      17,
+      8,
+      14,
+      10
+    ],
+    "target": 230,
+    "ground_truth": "((17 - 8) + 14) * 10"
+  },
+  {
+    "numbers": [
+      16,
+      2,
+      12,
+      21
+    ],
+    "target": 420,
+    "ground_truth": "((16 * 2) - 12) * 21"
+  },
+  {
+    "numbers": [
+      11,
+      23,
+      14,
+      14
+    ],
+    "target": 6,
+    "ground_truth": "((11 + 23) - 14) - 14"
+  },
+  {
+    "numbers": [
+      6,
+      25,
+      18,
+      16
+    ],
+    "target": 33,
+    "ground_truth": "((6 + 25) + 18) - 16"
+  },
+  {
+    "numbers": [
+      23,
+      5,
+      15,
+      2
+    ],
+    "target": 98,
+    "ground_truth": "((23 * 5) - 15) - 2"
+  },
+  {
+    "numbers": [
+      18,
+      17,
+      5,
+      13
+    ],
+    "target": 43,
+    "ground_truth": "((18 + 17) - 5) + 13"
+  },
+  {
+    "numbers": [
+      24,
+      7,
+      2,
+      9
+    ],
+    "target": 306,
+    "ground_truth": "((24 - 7) * 2) * 9"
+  },
+  {
+    "numbers": [
+      20,
+      2,
+      3,
+      7
+    ],
+    "target": 840,
+    "ground_truth": "((20 * 2) * 3) * 7"
+  },
+  {
+    "numbers": [
+      18,
+      7,
+      16,
+      7
+    ],
+    "target": 2,
+    "ground_truth": "((18 - 7) - 16) + 7"
+  },
+  {
+    "numbers": [
+      7,
+      7,
+      24,
+      4
+    ],
+    "target": 29,
+    "ground_truth": "((7 * 7) - 24) + 4"
+  },
+  {
+    "numbers": [
+      23,
+      20,
+      23,
+      7
+    ],
+    "target": 182,
+    "ground_truth": "((23 - 20) + 23) * 7"
+  },
+  {
+    "numbers": [
+      12,
+      10,
+      9,
+      12
+    ],
+    "target": 99,
+    "ground_truth": "((12 * 10) - 9) - 12"
+  },
+  {
+    "numbers": [
+      11,
+      14,
+      2,
+      19
+    ],
+    "target": 69,
+    "ground_truth": "((11 + 14) * 2) + 19"
+  },
+  {
+    "numbers": [
+      1,
+      9,
+      18,
+      19
+    ],
+    "target": 143,
+    "ground_truth": "((1 * 9) * 18) - 19"
+  },
+  {
+    "numbers": [
+      10,
+      5,
+      7,
+      11
+    ],
+    "target": 88,
+    "ground_truth": "((10 + 5) - 7) * 11"
+  },
+  {
+    "numbers": [
+      8,
+      16,
+      18,
+      21
+    ],
+    "target": 89,
+    "ground_truth": "((8 * 16) - 18) - 21"
+  },
+  {
+    "numbers": [
+      25,
+      16,
+      24,
+      21
+    ],
+    "target": 355,
+    "ground_truth": "((25 * 16) - 24) - 21"
+  },
+  {
+    "numbers": [
+      16,
+      6,
+      18,
+      21
+    ],
+    "target": 417,
+    "ground_truth": "((16 + 6) * 18) + 21"
+  },
+  {
+    "numbers": [
+      3,
+      22,
+      2,
+      25
+    ],
+    "target": 48,
+    "ground_truth": "((3 + 22) - 2) + 25"
+  },
+  {
+    "numbers": [
+      21,
+      8,
+      3,
+      23
+    ],
+    "target": 55,
+    "ground_truth": "((21 + 8) + 3) + 23"
+  },
+  {
+    "numbers": [
+      20,
+      16,
+      22,
+      16
+    ],
+    "target": 928,
+    "ground_truth": "((20 + 16) + 22) * 16"
+  },
+  {
+    "numbers": [
+      18,
+      14,
+      1,
+      1
+    ],
+    "target": 251,
+    "ground_truth": "((18 * 14) * 1) - 1"
+  },
+  {
+    "numbers": [
+      18,
+      10,
+      1,
+      17
+    ],
+    "target": 163,
+    "ground_truth": "((18 * 10) * 1) - 17"
+  },
+  {
+    "numbers": [
+      6,
+      4,
+      4,
+      17
+    ],
+    "target": 31,
+    "ground_truth": "((6 + 4) + 4) + 17"
+  },
+  {
+    "numbers": [
+      20,
+      17,
+      9,
+      12
+    ],
+    "target": 6,
+    "ground_truth": "((20 - 17) - 9) + 12"
+  },
+  {
+    "numbers": [
+      12,
+      13,
+      15,
+      19
+    ],
+    "target": 394,
+    "ground_truth": "((12 + 13) * 15) + 19"
+  },
+  {
+    "numbers": [
+      10,
+      22,
+      3,
+      21
+    ],
+    "target": 244,
+    "ground_truth": "((10 * 22) + 3) + 21"
+  },
+  {
+    "numbers": [
+      13,
+      13,
+      13,
+      18
+    ],
+    "target": 234,
+    "ground_truth": "((13 - 13) + 13) * 18"
+  },
+  {
+    "numbers": [
+      11,
+      19,
+      4,
+      17
+    ],
+    "target": 51,
+    "ground_truth": "((11 + 19) + 4) + 17"
+  },
+  {
+    "numbers": [
+      23,
+      19,
+      16,
+      9
+    ],
+    "target": 522,
+    "ground_truth": "((23 + 19) + 16) * 9"
+  },
+  {
+    "numbers": [
+      9,
+      18,
+      19,
+      22
+    ],
+    "target": 24,
+    "ground_truth": "((9 + 18) + 19) - 22"
+  },
+  {
+    "numbers": [
+      10,
+      6,
+      19,
+      8
+    ],
+    "target": 328,
+    "ground_truth": "((10 * 6) - 19) * 8"
+  },
+  {
+    "numbers": [
+      24,
+      3,
+      17,
+      24
+    ],
+    "target": 62,
+    "ground_truth": "((24 - 3) + 17) + 24"
+  },
+  {
+    "numbers": [
+      13,
+      25,
+      11,
+      1
+    ],
+    "target": 313,
+    "ground_truth": "((13 * 25) - 11) - 1"
+  },
+  {
+    "numbers": [
+      16,
+      8,
+      12,
+      18
+    ],
+    "target": 14,
+    "ground_truth": "((16 - 8) - 12) + 18"
+  },
+  {
+    "numbers": [
+      22,
+      19,
+      22,
+      13
+    ],
+    "target": 889,
+    "ground_truth": "((22 + 19) * 22) - 13"
+  },
+  {
+    "numbers": [
+      18,
+      17,
+      14,
+      4
+    ],
+    "target": 45,
+    "ground_truth": "((18 + 17) + 14) - 4"
+  },
+  {
+    "numbers": [
+      18,
+      3,
+      20,
+      20
+    ],
+    "target": 15,
+    "ground_truth": "((18 - 3) - 20) + 20"
+  },
+  {
+    "numbers": [
+      8,
+      19,
+      17,
+      6
+    ],
+    "target": 141,
+    "ground_truth": "((8 * 19) - 17) + 6"
+  },
+  {
+    "numbers": [
+      5,
+      9,
+      10,
+      9
+    ],
+    "target": 15,
+    "ground_truth": "((5 - 9) + 10) + 9"
+  },
+  {
+    "numbers": [
+      20,
+      7,
+      15,
+      4
+    ],
+    "target": 16,
+    "ground_truth": "((20 + 7) - 15) + 4"
+  },
+  {
+    "numbers": [
+      23,
+      7,
+      16,
+      11
+    ],
+    "target": 3,
+    "ground_truth": "((23 + 7) - 16) - 11"
+  },
+  {
+    "numbers": [
+      11,
+      13,
+      9,
+      13
+    ],
+    "target": 91,
+    "ground_truth": "((11 - 13) + 9) * 13"
+  },
+  {
+    "numbers": [
+      3,
+      14,
+      22,
+      16
+    ],
+    "target": 358,
+    "ground_truth": "((3 + 14) * 22) - 16"
+  },
+  {
+    "numbers": [
+      8,
+      9,
+      22,
+      5
+    ],
+    "target": 45,
+    "ground_truth": "((8 * 9) - 22) - 5"
+  },
+  {
+    "numbers": [
+      3,
+      15,
+      20,
+      16
+    ],
+    "target": 400,
+    "ground_truth": "((3 * 15) - 20) * 16"
+  },
+  {
+    "numbers": [
+      17,
+      23,
+      14,
+      18
+    ],
+    "target": 468,
+    "ground_truth": "((17 + 23) - 14) * 18"
+  },
+  {
+    "numbers": [
+      18,
+      20,
+      21,
+      3
+    ],
+    "target": 177,
+    "ground_truth": "((18 + 20) + 21) * 3"
+  },
+  {
+    "numbers": [
+      1,
+      4,
+      9,
+      8
+    ],
+    "target": 288,
+    "ground_truth": "((1 * 4) * 9) * 8"
+  },
+  {
+    "numbers": [
+      15,
+      7,
+      17,
+      16
+    ],
+    "target": 7,
+    "ground_truth": "((15 - 7) - 17) + 16"
+  },
+  {
+    "numbers": [
+      21,
+      6,
+      6,
+      21
+    ],
+    "target": 99,
+    "ground_truth": "((21 * 6) - 6) - 21"
+  },
+  {
+    "numbers": [
+      7,
+      15,
+      4,
+      9
+    ],
+    "target": 909,
+    "ground_truth": "((7 * 15) - 4) * 9"
+  },
+  {
+    "numbers": [
+      4,
+      12,
+      12,
+      15
+    ],
+    "target": 900,
+    "ground_truth": "((4 * 12) + 12) * 15"
+  },
+  {
+    "numbers": [
+      23,
+      10,
+      20,
+      19
+    ],
+    "target": 679,
+    "ground_truth": "((23 + 10) * 20) + 19"
+  },
+  {
+    "numbers": [
+      11,
+      4,
+      8,
+      10
+    ],
+    "target": 13,
+    "ground_truth": "((11 + 4) + 8) - 10"
+  },
+  {
+    "numbers": [
+      23,
+      5,
+      17,
+      13
+    ],
+    "target": 319,
+    "ground_truth": "((23 - 5) * 17) + 13"
+  },
+  {
+    "numbers": [
+      19,
+      13,
+      14,
+      6
+    ],
+    "target": 504,
+    "ground_truth": "((19 - 13) * 14) * 6"
+  },
+  {
+    "numbers": [
+      23,
+      21,
+      6,
+      18
+    ],
+    "target": 20,
+    "ground_truth": "((23 + 21) - 6) - 18"
+  },
+  {
+    "numbers": [
+      5,
+      6,
+      11,
+      15
+    ],
+    "target": 26,
+    "ground_truth": "((5 * 6) + 11) - 15"
+  },
+  {
+    "numbers": [
+      15,
+      16,
+      6,
+      3
+    ],
+    "target": 249,
+    "ground_truth": "((15 * 16) + 6) + 3"
+  },
+  {
+    "numbers": [
+      10,
+      2,
+      9,
+      8
+    ],
+    "target": 19,
+    "ground_truth": "((10 * 2) - 9) + 8"
+  },
+  {
+    "numbers": [
+      4,
+      19,
+      4,
+      9
+    ],
+    "target": 648,
+    "ground_truth": "((4 * 19) - 4) * 9"
+  },
+  {
+    "numbers": [
+      25,
+      2,
+      25,
+      24
+    ],
+    "target": 599,
+    "ground_truth": "((25 - 2) * 25) + 24"
+  },
+  {
+    "numbers": [
+      14,
+      4,
+      24,
+      21
+    ],
+    "target": 15,
+    "ground_truth": "((14 + 4) - 24) + 21"
+  },
+  {
+    "numbers": [
+      15,
+      9,
+      12,
+      3
+    ],
+    "target": 21,
+    "ground_truth": "((15 - 9) + 12) + 3"
+  },
+  {
+    "numbers": [
+      21,
+      14,
+      6,
+      20
+    ],
+    "target": 61,
+    "ground_truth": "((21 + 14) + 6) + 20"
+  },
+  {
+    "numbers": [
+      21,
+      5,
+      23,
+      5
+    ],
+    "target": 245,
+    "ground_truth": "((21 + 5) + 23) * 5"
+  },
+  {
+    "numbers": [
+      1,
+      25,
+      24,
+      3
+    ],
+    "target": 3,
+    "ground_truth": "((1 * 25) - 24) * 3"
+  },
+  {
+    "numbers": [
+      22,
+      23,
+      12,
+      3
+    ],
+    "target": 497,
+    "ground_truth": "((22 * 23) - 12) + 3"
+  },
+  {
+    "numbers": [
+      25,
+      2,
+      2,
+      4
+    ],
+    "target": 52,
+    "ground_truth": "((25 * 2) - 2) + 4"
+  },
+  {
+    "numbers": [
+      4,
+      6,
+      15,
+      15
+    ],
+    "target": 10,
+    "ground_truth": "((4 + 6) - 15) + 15"
+  },
+  {
+    "numbers": [
+      23,
+      5,
+      21,
+      10
+    ],
+    "target": 17,
+    "ground_truth": "((23 + 5) - 21) + 10"
+  },
+  {
+    "numbers": [
+      21,
+      12,
+      9,
+      3
+    ],
+    "target": 243,
+    "ground_truth": "((21 - 12) * 9) * 3"
+  },
+  {
+    "numbers": [
+      25,
+      8,
+      14,
+      21
+    ],
+    "target": 483,
+    "ground_truth": "((25 + 8) * 14) + 21"
+  },
+  {
+    "numbers": [
+      1,
+      7,
+      16,
+      3
+    ],
+    "target": 131,
+    "ground_truth": "((1 + 7) * 16) + 3"
+  },
+  {
+    "numbers": [
+      17,
+      22,
+      15,
+      1
+    ],
+    "target": 584,
+    "ground_truth": "((17 + 22) * 15) - 1"
+  },
+  {
+    "numbers": [
+      4,
+      14,
+      23,
+      5
+    ],
+    "target": 18,
+    "ground_truth": "((4 - 14) + 23) + 5"
+  },
+  {
+    "numbers": [
+      5,
+      14,
+      20,
+      22
+    ],
+    "target": 33,
+    "ground_truth": "((5 - 14) + 20) + 22"
+  },
+  {
+    "numbers": [
+      4,
+      5,
+      25,
+      4
+    ],
+    "target": 496,
+    "ground_truth": "((4 * 5) * 25) - 4"
+  },
+  {
+    "numbers": [
+      12,
+      14,
+      11,
+      5
+    ],
+    "target": 75,
+    "ground_truth": "((12 + 14) - 11) * 5"
+  },
+  {
+    "numbers": [
+      10,
+      25,
+      23,
+      1
+    ],
+    "target": 228,
+    "ground_truth": "((10 * 25) - 23) + 1"
+  },
+  {
+    "numbers": [
+      17,
+      20,
+      17,
+      7
+    ],
+    "target": 316,
+    "ground_truth": "((17 * 20) - 17) - 7"
+  },
+  {
+    "numbers": [
+      21,
+      2,
+      8,
+      16
+    ],
+    "target": 43,
+    "ground_truth": "((21 - 2) + 8) + 16"
+  },
+  {
+    "numbers": [
+      16,
+      21,
+      20,
+      3
+    ],
+    "target": 353,
+    "ground_truth": "((16 * 21) + 20) - 3"
+  },
+  {
+    "numbers": [
+      22,
+      6,
+      25,
+      16
+    ],
+    "target": 848,
+    "ground_truth": "((22 + 6) + 25) * 16"
+  },
+  {
+    "numbers": [
+      3,
+      1,
+      9,
+      7
+    ],
+    "target": 6,
+    "ground_truth": "((3 + 1) + 9) - 7"
+  },
+  {
+    "numbers": [
+      17,
+      10,
+      21,
+      23
+    ],
+    "target": 126,
+    "ground_truth": "((17 * 10) - 21) - 23"
+  },
+  {
+    "numbers": [
+      5,
+      9,
+      3,
+      10
+    ],
+    "target": 52,
+    "ground_truth": "((5 + 9) * 3) + 10"
+  },
+  {
+    "numbers": [
+      8,
+      2,
+      8,
+      3
+    ],
+    "target": 11,
+    "ground_truth": "((8 - 2) + 8) - 3"
+  },
+  {
+    "numbers": [
+      24,
+      6,
+      4,
+      1
+    ],
+    "target": 148,
+    "ground_truth": "((24 * 6) + 4) * 1"
+  },
+  {
+    "numbers": [
+      9,
+      6,
+      12,
+      5
+    ],
+    "target": 210,
+    "ground_truth": "((9 * 6) - 12) * 5"
+  },
+  {
+    "numbers": [
+      3,
+      9,
+      23,
+      19
+    ],
+    "target": 31,
+    "ground_truth": "((3 * 9) + 23) - 19"
+  },
+  {
+    "numbers": [
+      24,
+      4,
+      8,
+      24
+    ],
+    "target": 128,
+    "ground_truth": "((24 * 4) + 8) + 24"
+  },
+  {
+    "numbers": [
+      1,
+      8,
+      2,
+      16
+    ],
+    "target": 7,
+    "ground_truth": "((1 - 8) - 2) + 16"
+  },
+  {
+    "numbers": [
+      6,
+      2,
+      18,
+      23
+    ],
+    "target": 193,
+    "ground_truth": "((6 * 2) * 18) - 23"
+  },
+  {
+    "numbers": [
+      8,
+      11,
+      8,
+      14
+    ],
+    "target": 66,
+    "ground_truth": "((8 * 11) - 8) - 14"
+  },
+  {
+    "numbers": [
+      3,
+      19,
+      12,
+      4
+    ],
+    "target": 688,
+    "ground_truth": "((3 * 19) * 12) + 4"
+  },
+  {
+    "numbers": [
+      6,
+      8,
+      17,
+      2
+    ],
+    "target": 13,
+    "ground_truth": "((6 - 8) + 17) - 2"
+  },
+  {
+    "numbers": [
+      10,
+      25,
+      10,
+      11
+    ],
+    "target": 339,
+    "ground_truth": "((10 + 25) * 10) - 11"
+  },
+  {
+    "numbers": [
+      1,
+      12,
+      7,
+      10
+    ],
+    "target": 50,
+    "ground_truth": "((1 * 12) - 7) * 10"
+  },
+  {
+    "numbers": [
+      20,
+      8,
+      15,
+      12
+    ],
+    "target": 157,
+    "ground_truth": "((20 * 8) - 15) + 12"
+  },
+  {
+    "numbers": [
+      24,
+      18,
+      25,
+      8
+    ],
+    "target": 59,
+    "ground_truth": "((24 + 18) + 25) - 8"
+  },
+  {
+    "numbers": [
+      1,
+      8,
+      18,
+      12
+    ],
+    "target": 156,
+    "ground_truth": "((1 * 8) * 18) + 12"
+  },
+  {
+    "numbers": [
+      2,
+      5,
+      23,
+      9
+    ],
+    "target": 39,
+    "ground_truth": "((2 + 5) + 23) + 9"
+  },
+  {
+    "numbers": [
+      17,
+      14,
+      23,
+      12
+    ],
+    "target": 81,
+    "ground_truth": "((17 - 14) * 23) + 12"
+  },
+  {
+    "numbers": [
+      19,
+      4,
+      17,
+      5
+    ],
+    "target": 64,
+    "ground_truth": "((19 * 4) - 17) + 5"
+  },
+  {
+    "numbers": [
+      19,
+      19,
+      2,
+      14
+    ],
+    "target": 377,
+    "ground_truth": "((19 * 19) + 2) + 14"
+  },
+  {
+    "numbers": [
+      10,
+      9,
+      11,
+      13
+    ],
+    "target": 977,
+    "ground_truth": "((10 * 9) * 11) - 13"
+  },
+  {
+    "numbers": [
+      11,
+      15,
+      9,
+      8
+    ],
+    "target": 43,
+    "ground_truth": "((11 + 15) + 9) + 8"
+  },
+  {
+    "numbers": [
+      25,
+      25,
+      19,
+      4
+    ],
+    "target": 73,
+    "ground_truth": "((25 + 25) + 19) + 4"
+  },
+  {
+    "numbers": [
+      15,
+      15,
+      11,
+      14
+    ],
+    "target": 316,
+    "ground_truth": "((15 + 15) * 11) - 14"
+  },
+  {
+    "numbers": [
+      25,
+      7,
+      15,
+      10
+    ],
+    "target": 13,
+    "ground_truth": "((25 - 7) - 15) + 10"
+  },
+  {
+    "numbers": [
+      2,
+      7,
+      11,
+      5
+    ],
+    "target": 104,
+    "ground_truth": "((2 + 7) * 11) + 5"
+  },
+  {
+    "numbers": [
+      12,
+      13,
+      17,
+      2
+    ],
+    "target": 137,
+    "ground_truth": "((12 * 13) - 17) - 2"
+  },
+  {
+    "numbers": [
+      8,
+      4,
+      15,
+      4
+    ],
+    "target": 31,
+    "ground_truth": "((8 + 4) + 15) + 4"
+  },
+  {
+    "numbers": [
+      2,
+      25,
+      8,
+      5
+    ],
+    "target": 14,
+    "ground_truth": "((2 + 25) - 8) - 5"
+  },
+  {
+    "numbers": [
+      3,
+      1,
+      3,
+      7
+    ],
+    "target": 7,
+    "ground_truth": "((3 * 1) - 3) + 7"
+  },
+  {
+    "numbers": [
+      19,
+      14,
+      24,
+      13
+    ],
+    "target": 16,
+    "ground_truth": "((19 - 14) + 24) - 13"
+  },
+  {
+    "numbers": [
+      22,
+      14,
+      6,
+      12
+    ],
+    "target": 30,
+    "ground_truth": "((22 + 14) + 6) - 12"
+  },
+  {
+    "numbers": [
+      2,
+      3,
+      9,
+      13
+    ],
+    "target": 9,
+    "ground_truth": "((2 + 3) - 9) + 13"
+  },
+  {
+    "numbers": [
+      21,
+      17,
+      8,
+      21
+    ],
+    "target": 344,
+    "ground_truth": "((21 * 17) + 8) - 21"
+  },
+  {
+    "numbers": [
+      17,
+      11,
+      13,
+      9
+    ],
+    "target": 32,
+    "ground_truth": "((17 + 11) + 13) - 9"
+  },
+  {
+    "numbers": [
+      17,
+      12,
+      25,
+      19
+    ],
+    "target": 73,
+    "ground_truth": "((17 + 12) + 25) + 19"
+  },
+  {
+    "numbers": [
+      25,
+      8,
+      19,
+      13
+    ],
+    "target": 49,
+    "ground_truth": "((25 - 8) + 19) + 13"
+  },
+  {
+    "numbers": [
+      1,
+      23,
+      23,
+      12
+    ],
+    "target": 541,
+    "ground_truth": "((1 * 23) * 23) + 12"
+  },
+  {
+    "numbers": [
+      19,
+      7,
+      16,
+      18
+    ],
+    "target": 10,
+    "ground_truth": "((19 - 7) + 16) - 18"
+  },
+  {
+    "numbers": [
+      2,
+      3,
+      2,
+      8
+    ],
+    "target": 16,
+    "ground_truth": "((2 * 3) + 2) + 8"
+  },
+  {
+    "numbers": [
+      17,
+      16,
+      1,
+      11
+    ],
+    "target": 284,
+    "ground_truth": "((17 * 16) + 1) + 11"
+  },
+  {
+    "numbers": [
+      11,
+      23,
+      6,
+      11
+    ],
+    "target": 51,
+    "ground_truth": "((11 + 23) + 6) + 11"
+  },
+  {
+    "numbers": [
+      19,
+      23,
+      5,
+      25
+    ],
+    "target": 185,
+    "ground_truth": "((19 + 23) * 5) - 25"
+  },
+  {
+    "numbers": [
+      11,
+      10,
+      11,
+      5
+    ],
+    "target": 226,
+    "ground_truth": "((11 + 10) * 11) - 5"
+  },
+  {
+    "numbers": [
+      13,
+      10,
+      24,
+      23
+    ],
+    "target": 50,
+    "ground_truth": "((13 - 10) + 24) + 23"
+  },
+  {
+    "numbers": [
+      24,
+      1,
+      23,
+      19
+    ],
+    "target": 548,
+    "ground_truth": "((24 - 1) * 23) + 19"
+  },
+  {
+    "numbers": [
+      4,
+      16,
+      5,
+      11
+    ],
+    "target": 80,
+    "ground_truth": "((4 * 16) + 5) + 11"
+  },
+  {
+    "numbers": [
+      21,
+      24,
+      11,
+      15
+    ],
+    "target": 49,
+    "ground_truth": "((21 + 24) - 11) + 15"
+  },
+  {
+    "numbers": [
+      1,
+      2,
+      13,
+      15
+    ],
+    "target": 4,
+    "ground_truth": "((1 * 2) - 13) + 15"
+  },
+  {
+    "numbers": [
+      14,
+      16,
+      13,
+      12
+    ],
+    "target": 223,
+    "ground_truth": "((14 * 16) - 13) + 12"
+  },
+  {
+    "numbers": [
+      16,
+      19,
+      21,
+      25
+    ],
+    "target": 350,
+    "ground_truth": "((16 * 19) + 21) + 25"
+  },
+  {
+    "numbers": [
+      15,
+      3,
+      2,
+      10
+    ],
+    "target": 6,
+    "ground_truth": "((15 + 3) - 2) - 10"
+  },
+  {
+    "numbers": [
+      4,
+      3,
+      11,
+      6
+    ],
+    "target": 72,
+    "ground_truth": "((4 - 3) + 11) * 6"
+  },
+  {
+    "numbers": [
+      3,
+      18,
+      3,
+      11
+    ],
+    "target": 151,
+    "ground_truth": "((3 * 18) * 3) - 11"
+  },
+  {
+    "numbers": [
+      23,
+      1,
+      14,
+      21
+    ],
+    "target": 315,
+    "ground_truth": "((23 + 1) * 14) - 21"
+  },
+  {
+    "numbers": [
+      6,
+      2,
+      4,
+      11
+    ],
+    "target": 1,
+    "ground_truth": "((6 + 2) + 4) - 11"
+  },
+  {
+    "numbers": [
+      10,
+      10,
+      8,
+      4
+    ],
+    "target": 48,
+    "ground_truth": "((10 + 10) - 8) * 4"
+  },
+  {
+    "numbers": [
+      18,
+      16,
+      5,
+      2
+    ],
+    "target": 5,
+    "ground_truth": "((18 - 16) + 5) - 2"
+  },
+  {
+    "numbers": [
+      3,
+      10,
+      22,
+      21
+    ],
+    "target": 29,
+    "ground_truth": "((3 * 10) - 22) + 21"
+  },
+  {
+    "numbers": [
+      4,
+      1,
+      7,
+      6
+    ],
+    "target": 3,
+    "ground_truth": "((4 * 1) - 7) + 6"
+  },
+  {
+    "numbers": [
+      16,
+      4,
+      10,
+      13
+    ],
+    "target": 26,
+    "ground_truth": "((16 - 4) - 10) * 13"
+  },
+  {
+    "numbers": [
+      9,
+      3,
+      21,
+      18
+    ],
+    "target": 9,
+    "ground_truth": "((9 - 3) + 21) - 18"
+  },
+  {
+    "numbers": [
+      13,
+      12,
+      6,
+      15
+    ],
+    "target": 4,
+    "ground_truth": "((13 + 12) - 6) - 15"
+  },
+  {
+    "numbers": [
+      15,
+      9,
+      8,
+      9
+    ],
+    "target": 152,
+    "ground_truth": "((15 * 9) + 8) + 9"
+  },
+  {
+    "numbers": [
+      18,
+      14,
+      25,
+      19
+    ],
+    "target": 819,
+    "ground_truth": "((18 + 14) * 25) + 19"
+  },
+  {
+    "numbers": [
+      4,
+      25,
+      15,
+      6
+    ],
+    "target": 50,
+    "ground_truth": "((4 + 25) + 15) + 6"
+  },
+  {
+    "numbers": [
+      21,
+      5,
+      20,
+      9
+    ],
+    "target": 329,
+    "ground_truth": "((21 - 5) * 20) + 9"
+  },
+  {
+    "numbers": [
+      3,
+      13,
+      18,
+      13
+    ],
+    "target": 8,
+    "ground_truth": "((3 * 13) - 18) - 13"
+  },
+  {
+    "numbers": [
+      19,
+      25,
+      4,
+      4
+    ],
+    "target": 475,
+    "ground_truth": "((19 * 25) + 4) - 4"
+  },
+  {
+    "numbers": [
+      18,
+      12,
+      14,
+      9
+    ],
+    "target": 75,
+    "ground_truth": "((18 - 12) * 14) - 9"
+  },
+  {
+    "numbers": [
+      19,
+      20,
+      16,
+      2
+    ],
+    "target": 21,
+    "ground_truth": "((19 + 20) - 16) - 2"
+  },
+  {
+    "numbers": [
+      5,
+      20,
+      20,
+      22
+    ],
+    "target": 102,
+    "ground_truth": "((5 * 20) - 20) + 22"
+  },
+  {
+    "numbers": [
+      13,
+      11,
+      23,
+      8
+    ],
+    "target": 544,
+    "ground_truth": "((13 + 11) * 23) - 8"
+  },
+  {
+    "numbers": [
+      16,
+      23,
+      22,
+      4
+    ],
+    "target": 57,
+    "ground_truth": "((16 + 23) + 22) - 4"
+  },
+  {
+    "numbers": [
+      24,
+      15,
+      25,
+      11
+    ],
+    "target": 214,
+    "ground_truth": "((24 - 15) * 25) - 11"
+  },
+  {
+    "numbers": [
+      24,
+      16,
+      25,
+      17
+    ],
+    "target": 561,
+    "ground_truth": "((24 - 16) + 25) * 17"
+  },
+  {
+    "numbers": [
+      6,
+      3,
+      10,
+      23
+    ],
+    "target": 31,
+    "ground_truth": "((6 * 3) - 10) + 23"
+  },
+  {
+    "numbers": [
+      25,
+      17,
+      19,
+      1
+    ],
+    "target": 62,
+    "ground_truth": "((25 + 17) + 19) + 1"
+  },
+  {
+    "numbers": [
+      2,
+      8,
+      2,
+      15
+    ],
+    "target": 120,
+    "ground_truth": "((2 + 8) - 2) * 15"
+  },
+  {
+    "numbers": [
+      7,
+      9,
+      12,
+      15
+    ],
+    "target": 765,
+    "ground_truth": "((7 * 9) - 12) * 15"
+  },
+  {
+    "numbers": [
+      15,
+      6,
+      16,
+      19
+    ],
+    "target": 55,
+    "ground_truth": "((15 * 6) - 16) - 19"
+  },
+  {
+    "numbers": [
+      6,
+      9,
+      24,
+      23
+    ],
+    "target": 14,
+    "ground_truth": "((6 + 9) - 24) + 23"
+  },
+  {
+    "numbers": [
+      13,
+      2,
+      6,
+      19
+    ],
+    "target": 399,
+    "ground_truth": "((13 + 2) + 6) * 19"
+  },
+  {
+    "numbers": [
+      1,
+      25,
+      25,
+      22
+    ],
+    "target": 23,
+    "ground_truth": "((1 + 25) - 25) + 22"
+  },
+  {
+    "numbers": [
+      21,
+      6,
+      20,
+      1
+    ],
+    "target": 7,
+    "ground_truth": "((21 + 6) - 20) * 1"
+  },
+  {
+    "numbers": [
+      17,
+      20,
+      13,
+      19
+    ],
+    "target": 950,
+    "ground_truth": "((17 + 20) + 13) * 19"
+  },
+  {
+    "numbers": [
+      10,
+      22,
+      4,
+      16
+    ],
+    "target": 12,
+    "ground_truth": "((10 + 22) - 4) - 16"
+  },
+  {
+    "numbers": [
+      10,
+      7,
+      5,
+      17
+    ],
+    "target": 374,
+    "ground_truth": "((10 + 7) + 5) * 17"
+  },
+  {
+    "numbers": [
+      13,
+      22,
+      11,
+      22
+    ],
+    "target": 407,
+    "ground_truth": "((13 + 22) * 11) + 22"
+  },
+  {
+    "numbers": [
+      24,
+      2,
+      19,
+      23
+    ],
+    "target": 44,
+    "ground_truth": "((24 * 2) + 19) - 23"
+  },
+  {
+    "numbers": [
+      6,
+      10,
+      4,
+      16
+    ],
+    "target": 48,
+    "ground_truth": "((6 + 10) * 4) - 16"
+  },
+  {
+    "numbers": [
+      3,
+      8,
+      12,
+      8
+    ],
+    "target": 4,
+    "ground_truth": "((3 * 8) - 12) - 8"
+  },
+  {
+    "numbers": [
+      11,
+      12,
+      9,
+      19
+    ],
+    "target": 9,
+    "ground_truth": "((11 - 12) - 9) + 19"
+  },
+  {
+    "numbers": [
+      16,
+      2,
+      21,
+      19
+    ],
+    "target": 691,
+    "ground_truth": "((16 * 2) * 21) + 19"
+  },
+  {
+    "numbers": [
+      16,
+      7,
+      17,
+      4
+    ],
+    "target": 380,
+    "ground_truth": "((16 * 7) - 17) * 4"
+  },
+  {
+    "numbers": [
+      10,
+      14,
+      2,
+      5
+    ],
+    "target": 21,
+    "ground_truth": "((10 + 14) + 2) - 5"
+  },
+  {
+    "numbers": [
+      25,
+      3,
+      16,
+      11
+    ],
+    "target": 80,
+    "ground_truth": "((25 * 3) + 16) - 11"
+  },
+  {
+    "numbers": [
+      21,
+      2,
+      1,
+      15
+    ],
+    "target": 35,
+    "ground_truth": "((21 - 2) + 1) + 15"
+  },
+  {
+    "numbers": [
+      19,
+      25,
+      6,
+      16
+    ],
+    "target": 800,
+    "ground_truth": "((19 + 25) + 6) * 16"
+  },
+  {
+    "numbers": [
+      11,
+      25,
+      17,
+      7
+    ],
+    "target": 619,
+    "ground_truth": "((11 + 25) * 17) + 7"
+  },
+  {
+    "numbers": [
+      21,
+      24,
+      8,
+      8
+    ],
+    "target": 488,
+    "ground_truth": "((21 * 24) - 8) - 8"
+  },
+  {
+    "numbers": [
+      5,
+      4,
+      13,
+      17
+    ],
+    "target": 24,
+    "ground_truth": "((5 * 4) - 13) + 17"
+  },
+  {
+    "numbers": [
+      3,
+      2,
+      10,
+      10
+    ],
+    "target": 100,
+    "ground_truth": "((3 - 2) * 10) * 10"
+  },
+  {
+    "numbers": [
+      20,
+      17,
+      11,
+      14
+    ],
+    "target": 337,
+    "ground_truth": "((20 * 17) + 11) - 14"
+  },
+  {
+    "numbers": [
+      16,
+      12,
+      25,
+      7
+    ],
+    "target": 10,
+    "ground_truth": "((16 + 12) - 25) + 7"
+  },
+  {
+    "numbers": [
+      8,
+      8,
+      24,
+      5
+    ],
+    "target": 389,
+    "ground_truth": "((8 + 8) * 24) + 5"
+  },
+  {
+    "numbers": [
+      19,
+      17,
+      6,
+      4
+    ],
+    "target": 48,
+    "ground_truth": "((19 - 17) * 6) * 4"
+  },
+  {
+    "numbers": [
+      2,
+      13,
+      21,
+      9
+    ],
+    "target": 555,
+    "ground_truth": "((2 * 13) * 21) + 9"
+  },
+  {
+    "numbers": [
+      20,
+      2,
+      22,
+      4
+    ],
+    "target": 66,
+    "ground_truth": "((20 * 2) + 22) + 4"
+  },
+  {
+    "numbers": [
+      23,
+      4,
+      14,
+      15
+    ],
+    "target": 495,
+    "ground_truth": "((23 - 4) + 14) * 15"
+  },
+  {
+    "numbers": [
+      21,
+      1,
+      10,
+      14
+    ],
+    "target": 434,
+    "ground_truth": "((21 * 1) + 10) * 14"
+  },
+  {
+    "numbers": [
+      17,
+      9,
+      20,
+      20
+    ],
+    "target": 153,
+    "ground_truth": "((17 * 9) + 20) - 20"
+  },
+  {
+    "numbers": [
+      4,
+      17,
+      24,
+      20
+    ],
+    "target": 17,
+    "ground_truth": "((4 + 17) - 24) + 20"
+  },
+  {
+    "numbers": [
+      4,
+      16,
+      7,
+      20
+    ],
+    "target": 260,
+    "ground_truth": "((4 + 16) - 7) * 20"
+  },
+  {
+    "numbers": [
+      7,
+      12,
+      23,
+      14
+    ],
+    "target": 32,
+    "ground_truth": "((7 - 12) + 23) + 14"
+  },
+  {
+    "numbers": [
+      18,
+      16,
+      7,
+      23
+    ],
+    "target": 18,
+    "ground_truth": "((18 - 16) - 7) + 23"
+  },
+  {
+    "numbers": [
+      1,
+      1,
+      22,
+      3
+    ],
+    "target": 132,
+    "ground_truth": "((1 + 1) * 22) * 3"
+  },
+  {
+    "numbers": [
+      9,
+      15,
+      2,
+      4
+    ],
+    "target": 22,
+    "ground_truth": "((9 + 15) + 2) - 4"
+  },
+  {
+    "numbers": [
+      12,
+      22,
+      11,
+      14
+    ],
+    "target": 289,
+    "ground_truth": "((12 * 22) + 11) + 14"
+  },
+  {
+    "numbers": [
+      25,
+      2,
+      1,
+      5
+    ],
+    "target": 55,
+    "ground_truth": "((25 * 2) * 1) + 5"
+  },
+  {
+    "numbers": [
+      11,
+      12,
+      15,
+      20
+    ],
+    "target": 5,
+    "ground_truth": "((11 - 12) * 15) + 20"
+  },
+  {
+    "numbers": [
+      4,
+      5,
+      23,
+      24
+    ],
+    "target": 56,
+    "ground_truth": "((4 + 5) + 23) + 24"
+  },
+  {
+    "numbers": [
+      14,
+      19,
+      16,
+      19
+    ],
+    "target": 269,
+    "ground_truth": "((14 * 19) - 16) + 19"
+  },
+  {
+    "numbers": [
+      2,
+      3,
+      9,
+      21
+    ],
+    "target": 168,
+    "ground_truth": "((2 - 3) + 9) * 21"
+  },
+  {
+    "numbers": [
+      20,
+      4,
+      14,
+      22
+    ],
+    "target": 72,
+    "ground_truth": "((20 * 4) + 14) - 22"
+  },
+  {
+    "numbers": [
+      12,
+      22,
+      22,
+      21
+    ],
+    "target": 252,
+    "ground_truth": "((12 - 22) + 22) * 21"
+  },
+  {
+    "numbers": [
+      20,
+      2,
+      1,
+      21
+    ],
+    "target": 1,
+    "ground_truth": "((20 + 2) * 1) - 21"
+  },
+  {
+    "numbers": [
+      16,
+      6,
+      3,
+      25
+    ],
+    "target": 32,
+    "ground_truth": "((16 - 6) - 3) + 25"
+  },
+  {
+    "numbers": [
+      11,
+      9,
+      2,
+      17
+    ],
+    "target": 680,
+    "ground_truth": "((11 + 9) * 2) * 17"
+  },
+  {
+    "numbers": [
+      15,
+      3,
+      16,
+      15
+    ],
+    "target": 13,
+    "ground_truth": "((15 - 3) + 16) - 15"
+  },
+  {
+    "numbers": [
+      24,
+      21,
+      1,
+      4
+    ],
+    "target": 6,
+    "ground_truth": "((24 - 21) - 1) + 4"
+  },
+  {
+    "numbers": [
+      18,
+      18,
+      1,
+      3
+    ],
+    "target": 972,
+    "ground_truth": "((18 * 18) * 1) * 3"
+  },
+  {
+    "numbers": [
+      23,
+      15,
+      4,
+      4
+    ],
+    "target": 353,
+    "ground_truth": "((23 * 15) + 4) + 4"
+  }
+]

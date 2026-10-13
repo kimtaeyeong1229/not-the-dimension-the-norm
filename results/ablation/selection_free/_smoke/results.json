@@ -1,0 +1,45 @@
+{
+  "args": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "dataset": "gsm8k",
+    "seed": 42,
+    "sigmas": "0.05",
+    "k_max": 4,
+    "k_values": "1,4",
+    "num_engines": 2,
+    "gpu_memory": 0.4,
+    "output_dir": "results/reviewexp/e1_selection_free/_smoke"
+  },
+  "tl_info": {
+    "v_dim": 12,
+    "v_groups": 12,
+    "modules": 96
+  },
+  "base_test_accuracy": 0.25,
+  "selection_free": {
+    "0.05": {
+      "accuracies": {
+        "1": 0.375,
+        "4": 0.375
+      },
+      "seconds": 18.847805738449097,
+      "seeds": [
+        1769846013,
+        1348767655,
+        886957889,
+        1052514205
+      ]
+    }
+  },
+  "selected_arm_n200": {
+    "base_test": 0.444275966641395,
+    "ensemble_results": {
+      "1": 0.4450341167551175,
+      "10": 0.4761182714177407,
+      "40": 0.47763457164518575,
+      "50": 0.4829416224412434,
+      "100": 0.488248673237301
+    }
+  },
+  "end_time": "2026-07-20T07:52:46.916773"
+}

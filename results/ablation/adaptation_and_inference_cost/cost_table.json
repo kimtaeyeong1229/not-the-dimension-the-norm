@@ -1,0 +1,45 @@
+[
+  {
+    "method": "ModelPinch (TL-RandOpt)",
+    "n_seeds": 3,
+    "search_dim": 12,
+    "svd_sec": 5.032786565367132,
+    "init_sec": 10.69958014289538,
+    "step_sec": 11.610023332275452,
+    "step_std": 0.457358406295576,
+    "total_search_sec": 11610.02333227545,
+    "peak_gib": 3.6270618438720703,
+    "ens_per_model_sec": 13.048647294410815,
+    "n_fit": 200,
+    "measured_pop": 50
+  },
+  {
+    "method": "Full-Weight RandOpt",
+    "n_seeds": 3,
+    "search_dim": 494032768,
+    "svd_sec": 5.018811023173233,
+    "init_sec": 10.693648961993555,
+    "step_sec": 11.354166862439987,
+    "step_std": 0.03184132138629649,
+    "total_search_sec": 11354.166862439984,
+    "peak_gib": 3.233210563659668,
+    "ens_per_model_sec": 13.240524785236147,
+    "n_fit": 200,
+    "measured_pop": 50
+  },
+  {
+    "method": "TinyLoRA + GRPO",
+    "n_seeds": 3,
+    "search_dim": 12,
+    "svd_sec": null,
+    "init_sec": null,
+    "step_sec": 5.052309757073721,
+    "step_std": 0.0,
+    "total_search_sec": 1010.461951414744,
+    "peak_gib": 5.773937066396077,
+    "ens_per_model_sec": null,
+    "n_fit": null,
+    "measured_pop": null,
+    "epochs": 1.0
+  }
+]

@@ -1,0 +1,26 @@
+from .base import DatasetHandler
+from .countdown import CountdownHandler
+from .gsm8k import GSM8KHandler
+from .math500 import MATH500Handler
+from .mbpp import MBPPHandler
+from .olympiadbench import OlympiadBenchHandler
+from .rocstories import ROCStoriesHandler
+from .uspto50k import USPTO50KHandler
+
+DATASET_HANDLERS = {
+    "gsm8k": GSM8KHandler,
+    "math500": MATH500Handler,
+    "countdown": CountdownHandler,
+    "olympiadbench": OlympiadBenchHandler,
+    "mbpp": MBPPHandler,
+    "uspto50k": USPTO50KHandler,
+    "rocstories": ROCStoriesHandler,
+}
+
+def get_dataset_handler(name: str) -> DatasetHandler:
+    if name not in DATASET_HANDLERS:
+        raise ValueError(f"Unknown dataset: {name}. Available: {list(DATASET_HANDLERS.keys())}")
+    return DATASET_HANDLERS[name]()
+
+def list_datasets() -> list:
+    return list(DATASET_HANDLERS.keys())

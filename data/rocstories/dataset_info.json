@@ -1,0 +1,59 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "rocstories-combined",
+  "dataset_size": 54717532,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/shawon/rocstories-combined@9598341a569ba8cd3c9a1f61f70233e1b966f28d/data/train-00000-of-00001.parquet": {
+      "num_bytes": 32722430,
+      "checksum": null
+    }
+  },
+  "download_size": 32722430,
+  "features": {
+    "title": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "sentences": {
+      "feature": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "_type": "List"
+    },
+    "shuffled_sentences": {
+      "feature": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "_type": "List"
+    },
+    "gold_order": {
+      "feature": {
+        "dtype": "int64",
+        "_type": "Value"
+      },
+      "_type": "List"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 87439962,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 54717532,
+      "num_examples": 98161,
+      "dataset_name": "rocstories-combined"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

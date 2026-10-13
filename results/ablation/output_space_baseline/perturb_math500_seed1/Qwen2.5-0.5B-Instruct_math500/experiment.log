@@ -1,0 +1,12 @@
+2026-07-25 02:49:25 | ============================================================
+2026-07-25 02:49:25 | TinyLoRA-RandOpt (vLLM)
+2026-07-25 02:49:25 |   Model: Qwen/Qwen2.5-0.5B-Instruct
+2026-07-25 02:49:25 |   Dataset: math500
+2026-07-25 02:49:25 |   Population: 1000
+2026-07-25 02:49:25 |   Engines: 2, TP: 1
+2026-07-25 02:49:25 |   TinyLoRA configs: ['tiny']
+2026-07-25 02:49:25 |   Compare FW-RandOpt: False
+2026-07-25 02:49:25 |   Output: results/ablation/output_space_baseline/perturb_math500_seed1/Qwen2.5-0.5B-Instruct_math500
+2026-07-25 02:49:25 | ============================================================
+2026-07-25 02:49:25 | Handler: math500, max_tokens=2048
+2026-07-25 02:49:29 | Data: train=200, test=300
