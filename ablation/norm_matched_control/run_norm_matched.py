@@ -148,8 +148,11 @@ def main():
     topk = [(s, g, v) for (s, g), v in srt[:max_k]]
     kvals = sorted(set([1] + [max(1, int(len(scores) * r)) for r in ratios]))
 
-    ens, _ = run_ensemble(engines, test_prompts, test_data, sp, topk,
-                          perturb_method="nm", k_values=kvals, handler=handler)
+    ens, ens_resp = run_ensemble(engines, test_prompts, test_data, sp, topk,
+                                 perturb_method="nm", k_values=kvals, handler=handler)
+    # save test responses of the top-K candidates (for paired comparison across arms on the same items)
+    with open(os.path.join(args.output_dir, "responses.json"), "w") as f:
+        json.dump({str(k): v for k, v in ens_resp.items()}, f)
 
     res = {
         "mode": args.mode, "args": vars(args), "init": i0,
