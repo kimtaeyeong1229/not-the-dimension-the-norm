@@ -1,5 +1,5 @@
 # Public repository: code, results, data and working documents are tracked.
-# Never commit assistant/agent files, private notes, or review texts.
+# Never commit assistant or agent files and private notes.
 __pycache__/
 *.pyc
 *.pyo

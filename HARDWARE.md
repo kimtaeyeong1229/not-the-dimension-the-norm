@@ -183,7 +183,7 @@ The mount is also the same: `/home/user/workspace/Subspace` → `/workspace` (rw
 
 Measured with **the same protocol** as Machine A (pop=24, train=200, max_tokens=256,
 `VLLM_SWAP_SPACE_GB=0`, `--skip_ensemble`). Runner: `ablation/adaptation_and_inference_cost/tune_engines.sh`.
-Raw output: `logs/exp2_tune.log`, `results/reviewexp/2_cost/_tune/`.
+Raw tuning logs were not kept in this repository.
 
 | num_engines | gpu_memory | steps/s | vs N=1 | peak GPU (nvidia-smi) | Result |
 |---|---|---|---|---|---|
