@@ -1,5 +1,5 @@
-# Open-research repository: tracks experiment results, data, and working documents too.
-# (The anonymous repository's .gitignore excluded results/ data/ materials/ archive/, but they are included here)
+# Public repository: code, results, data and working documents are tracked.
+# Never commit assistant/agent files, private notes, or review texts.
 __pycache__/
 *.pyc
 *.pyo
@@ -18,3 +18,9 @@ env/
 *.pt
 *.bin
 *.safetensors
+CLAUDE.md
+**/CLAUDE.md
+AGENTS.md
+.claude/
+local/
+journal.md
