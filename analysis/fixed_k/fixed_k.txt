@@ -1,0 +1,27 @@
+cells 49
+
+## tiny - FW
+K=1 (top-1, no test selection)     mean -1.38 pts  t=-1.62  95%CI [-3.09,+0.34]  A<B 29  A>B 19  tie 1  sign p=1.9e-01
+K=1% of N (10 / 50)                mean -0.79 pts  t=-1.44  95%CI [-1.90,+0.32]  A<B 28  A>B 19  tie 2  sign p=2.4e-01
+K=4% of N (40 / 200)               mean -1.33 pts  t=-2.12  95%CI [-2.59,-0.07]  A<B 32  A>B 14  tie 3  sign p=1.1e-02
+K=5% of N (50 / 250)               mean -1.48 pts  t=-2.27  95%CI [-2.80,-0.17]  A<B 33  A>B 15  tie 1  sign p=1.3e-02
+K=10% of N (100 / 500)             mean -1.47 pts  t=-2.12  95%CI [-2.86,-0.08]  A<B 35  A>B 14  tie 0  sign p=3.8e-03
+best K per arm (paper)             mean -1.79 pts  t=-4.08  95%CI [-2.67,-0.91]  A<B 37  A>B 11  tie 1  sign p=2.2e-04
+
+## tiny - FW (35 non-saturated cells)
+K=1 (top-1, no test selection)     mean -1.14 pts  t=-1.81  95%CI [-2.40,+0.13]  A<B 21  A>B 13  tie 1  sign p=2.3e-01
+K=1% of N (10 / 50)                mean -1.27 pts  t=-2.26  95%CI [-2.40,-0.14]  A<B 20  A>B 14  tie 1  sign p=3.9e-01
+K=4% of N (40 / 200)               mean -1.99 pts  t=-4.10  95%CI [-2.97,-1.02]  A<B 24  A>B 9  tie 2  sign p=1.4e-02
+K=5% of N (50 / 250)               mean -2.22 pts  t=-4.43  95%CI [-3.23,-1.21]  A<B 26  A>B 9  tie 0  sign p=6.0e-03
+K=10% of N (100 / 500)             mean -2.35 pts  t=-5.26  95%CI [-3.24,-1.45]  A<B 28  A>B 7  tie 0  sign p=5.1e-04
+best K per arm (paper)             mean -2.43 pts  t=-5.15  95%CI [-3.38,-1.48]  A<B 28  A>B 7  tie 0  sign p=5.1e-04
+
+## ultra_tiny - large
+K=1 (top-1, no test selection)     mean +2.18 pts  t=+1.61  95%CI [-0.55,+4.90]  A<B 25  A>B 22  tie 2  sign p=7.7e-01
+K=1% of N (10 / 50)                mean -0.80 pts  t=-1.31  95%CI [-2.04,+0.43]  A<B 32  A>B 13  tie 4  sign p=6.6e-03
+K=4% of N (40 / 200)               mean -1.00 pts  t=-1.10  95%CI [-2.83,+0.82]  A<B 28  A>B 17  tie 4  sign p=1.4e-01
+K=5% of N (50 / 250)               mean -1.05 pts  t=-1.09  95%CI [-3.00,+0.89]  A<B 28  A>B 18  tie 3  sign p=1.8e-01
+K=10% of N (100 / 500)             mean -0.89 pts  t=-0.97  95%CI [-2.75,+0.96]  A<B 25  A>B 20  tie 4  sign p=5.5e-01
+best K per arm (paper)             mean -1.01 pts  t=-1.19  95%CI [-2.71,+0.69]  A<B 27  A>B 19  tie 3  sign p=3.0e-01
+
+K sets: [(1, 10, 20, 50, 100), (1, 10, 40, 50, 100), (1, 50, 100, 250, 500), (1, 50, 200, 250, 500)]

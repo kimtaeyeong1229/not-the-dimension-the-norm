@@ -1,12 +1,14 @@
-> **Full experiment record.** This repository contains the code together with all results
-> (`results/`), data (`data/`), and working documents. The 15 response JSON files larger than 100 MB
-> (`results/ablation/train_split_sensitivity/*/Qwen2.5-0.5B-Instruct_gsm8k/responses/tl_randopt_tiny_responses.json`)
-> are stored as `.json.gz` because of the GitHub file size limit; run `gunzip` on them before use.
-
 # Not the Dimension, the Norm
 
-Code for a phenomenon study of gradient-free, low-dimensional random adaptation
-of large language models.
+Code and full experiment record for
+**Not the Dimension, the Norm: What Matters in Gradient-Free Weight Perturbation of Language Models**
+(AAAI 2027, [arXiv:2608.01624](https://arxiv.org/abs/2608.01624)).
+
+This repository is an open research record. Besides the code it contains every
+result file (`results/`), the prepared data (`data/`), and the working documents
+written along the way (`materials/`, `archive/`, mostly in Korean). Per-cell
+summaries of the main grid are in `results_per_cell/`. Response JSON files larger
+than 100 MB are stored as `.json.gz`.
 
 We take a frozen base LLM and adapt it without gradients: sample a population of
 random weight perturbations confined to a tiny subspace, score each candidate on
@@ -58,15 +60,22 @@ ablation behind these claims.
 │   ├── grpo_baseline/, grpo_optparam/     Compute-matched GRPO baselines
 │   ├── selection_free/, output_space_baseline/  Selection / aggregation studies
 │   ├── train_split_sensitivity/           Fitness-set size sensitivity
-│   └── subspace_vs_tinylora/            Frame comparison
+│   ├── subspace_vs_tinylora/              Frame comparison
+│   └── second_cell_frame/                 Frame control on a second cell (added after submission)
 │
+├── analysis/             Post-hoc analyses
+│   ├── geometry/                          Grassmann overlap between frames
+│   ├── update_norms/                      Actual ||dW|| per frame and setting (added after submission)
+│   └── fixed_k/                           Fixed-K re-aggregation of the main grid (added after submission)
+│
+├── results/              Raw outputs of every run (results.json, logs, responses)
+├── results_per_cell/     Per-cell summaries of the main grid
+├── data/                 Prepared benchmark splits
+├── materials/, archive/  Working documents, drafts, and figure sources
 ├── Dockerfile
 ├── requirements.txt
 └── LICENSE
 ```
-
-`data/`, `results/`, `logs/`, and the working `materials/` and `plans/`
-directories are kept out of version control.
 
 ---
 
