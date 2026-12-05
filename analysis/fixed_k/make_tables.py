@@ -145,3 +145,25 @@ def perk(root):
 
 if len(sys.argv) > 3 and sys.argv[3] == "perk":
     perk(root)
+
+
+def compact(cells):
+    out = []
+    for model, label in MODELS:
+        cols = []
+        for b, _ in BENCH:
+            key = next(k for k in cells if k[1] == b and k[0].replace("-Instruct", "").startswith(model.replace("-Instruct", "")))
+            r = cells[key]
+            t, f = round(r["tiny"], 3), round(r["fw"], 3)
+            ts, fs = fmt(t), fmt(f)
+            if t >= f:
+                ts = f"\\textbf{{{ts}}}"
+            if f >= t:
+                fs = f"\\textbf{{{fs}}}"
+            cols.append(f"{fmt(round(r['base'], 3))} & {ts} & {fs}")
+        out.append(f"{label} & " + " & ".join(cols) + " \\\\")
+    print("\n".join(out))
+
+
+if len(sys.argv) > 3 and sys.argv[3] == "compact":
+    compact(cells)
