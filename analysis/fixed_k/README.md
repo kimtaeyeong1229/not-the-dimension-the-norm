@@ -19,3 +19,15 @@ python3 -I analysis/fixed_k/fixed_k.py . > analysis/fixed_k/fixed_k.txt
 Selecting K on the test set does not create the parity, since every fixed K gives a
 gap equal to or smaller than best K. Full output, including the 35 non-saturated cells
 and the ultra-tiny vs. large comparison, is in `fixed_k.txt`.
+
+## Paper tables and figures at fixed K
+
+`make_tables.py` prints the LaTeX rows of the per-model gap table, the full grid, and the
+per-K grid, and `make_figures.py` draws the GSM8K scale figure and the parity scatter,
+all at K = 50 (pass `best` or another K to compare).
+
+```bash
+python3 -I analysis/fixed_k/make_tables.py . 50
+python3 -I analysis/fixed_k/make_tables.py . 50 perk
+python3 -I analysis/fixed_k/make_figures.py . <output_dir> 50
+```
